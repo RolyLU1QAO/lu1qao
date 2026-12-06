@@ -2,17 +2,17 @@
     {
         "pais": "Indonesia",
         "iso": "id",
-        "estaciones": 56
+        "estaciones": 62
     },
     {
         "pais": "Argentina",
         "iso": "ar",
-        "estaciones": 25
+        "estaciones": 27
     },
     {
         "pais": "España",
         "iso": "es",
-        "estaciones": 16
+        "estaciones": 17
     },
     {
         "pais": "Brasil",
@@ -20,14 +20,14 @@
         "estaciones": 10
     },
     {
+        "pais": "Alemania",
+        "iso": "de",
+        "estaciones": 9
+    },
+    {
         "pais": "Chile",
         "iso": "cl",
         "estaciones": 8
-    },
-    {
-        "pais": "Ecuador",
-        "iso": "ec",
-        "estaciones": 7
     },
     {
         "pais": "Perú",
@@ -35,13 +35,13 @@
         "estaciones": 7
     },
     {
-        "pais": "Alemania",
-        "iso": "de",
+        "pais": "Ecuador",
+        "iso": "ec",
         "estaciones": 7
     },
     {
-        "pais": "Malasia",
-        "iso": "my",
+        "pais": "Venezuela",
+        "iso": "ve",
         "estaciones": 5
     },
     {
@@ -50,13 +50,13 @@
         "estaciones": 5
     },
     {
-        "pais": "Venezuela",
-        "iso": "ve",
+        "pais": "Colombia",
+        "iso": "co",
         "estaciones": 5
     },
     {
-        "pais": "Colombia",
-        "iso": "co",
+        "pais": "Malasia",
+        "iso": "my",
         "estaciones": 5
     },
     {
@@ -70,8 +70,8 @@
         "estaciones": 3
     },
     {
-        "pais": "Canarias",
-        "iso": "es",
+        "pais": "Puerto Rico",
+        "iso": "pr",
         "estaciones": 2
     },
     {
@@ -85,14 +85,19 @@
         "estaciones": 2
     },
     {
+        "pais": "Canarias",
+        "iso": "es",
+        "estaciones": 2
+    },
+    {
         "pais": "Portugal",
         "iso": "pt",
         "estaciones": 2
     },
     {
-        "pais": "Puerto Rico",
-        "iso": "pr",
-        "estaciones": 2
+        "pais": "Sudáfrica",
+        "iso": "za",
+        "estaciones": 1
     },
     {
         "pais": "Filipinas",
@@ -100,8 +105,13 @@
         "estaciones": 1
     },
     {
-        "pais": "Sudáfrica",
-        "iso": "za",
+        "pais": "Nicaragua",
+        "iso": "ni",
+        "estaciones": 1
+    },
+    {
+        "pais": "India",
+        "iso": "in",
         "estaciones": 1
     },
     {
@@ -112,16 +122,6 @@
     {
         "pais": "Cuba",
         "iso": "cu",
-        "estaciones": 1
-    },
-    {
-        "pais": "India",
-        "iso": "in",
-        "estaciones": 1
-    },
-    {
-        "pais": "Nicaragua",
-        "iso": "ni",
         "estaciones": 1
     }
 ]
