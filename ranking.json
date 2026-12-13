@@ -1,4 +1,31 @@
 {
+    "CX2TG": {
+        "total_eventos": 10,
+        "eventos": [
+            "01.Fleming",
+            "02.Forest",
+            "03.Edwin",
+            "04.Fm",
+            "05.Bipolar",
+            "06.Micro",
+            "07.Mosfet",
+            "08.4004",
+            "09.Sdr",
+            "10.Nano"
+        ]
+    },
+    "LU2EQI": {
+        "total_eventos": 7,
+        "eventos": [
+            "01.Fleming",
+            "02.Forest",
+            "03.Edwin",
+            "04.Fm",
+            "05.Bipolar",
+            "06.Micro",
+            "10.Nano"
+        ]
+    },
     "9W3FAB": {
         "total_eventos": 4,
         "eventos": [
@@ -8,230 +35,8 @@
             "06.Micro"
         ]
     },
-    "YC6ANO": {
-        "total_eventos": 3,
-        "eventos": [
-            "01.Fleming",
-            "03.Edwin",
-            "04.Fm"
-        ]
-    },
-    "CA4FAX": {
-        "total_eventos": 9,
-        "eventos": [
-            "01.Fleming",
-            "02.Forest",
-            "03.Edwin",
-            "04.Fm",
-            "05.Bipolar",
-            "06.Micro",
-            "07.Mosfet",
-            "08.4004",
-            "09.Sdr"
-        ]
-    },
-    "YD2VLD": {
-        "total_eventos": 5,
-        "eventos": [
-            "01.Fleming",
-            "03.Edwin",
-            "05.Bipolar",
-            "06.Micro",
-            "09.Sdr"
-        ]
-    },
-    "YD3ACK": {
-        "total_eventos": 1,
-        "eventos": [
-            "01.Fleming"
-        ]
-    },
-    "YD6HHD": {
-        "total_eventos": 5,
-        "eventos": [
-            "01.Fleming",
-            "06.Micro",
-            "07.Mosfet",
-            "08.4004",
-            "09.Sdr"
-        ]
-    },
-    "YC2UAI": {
-        "total_eventos": 9,
-        "eventos": [
-            "01.Fleming",
-            "02.Forest",
-            "03.Edwin",
-            "04.Fm",
-            "05.Bipolar",
-            "06.Micro",
-            "07.Mosfet",
-            "08.4004",
-            "09.Sdr"
-        ]
-    },
-    "YG1CBG": {
-        "total_eventos": 9,
-        "eventos": [
-            "01.Fleming",
-            "02.Forest",
-            "03.Edwin",
-            "04.Fm",
-            "05.Bipolar",
-            "06.Micro",
-            "07.Mosfet",
-            "08.4004",
-            "09.Sdr"
-        ]
-    },
-    "LU9TRL": {
-        "total_eventos": 9,
-        "eventos": [
-            "01.Fleming",
-            "02.Forest",
-            "03.Edwin",
-            "04.Fm",
-            "05.Bipolar",
-            "06.Micro",
-            "07.Mosfet",
-            "08.4004",
-            "09.Sdr"
-        ]
-    },
-    "DO1FFO": {
-        "total_eventos": 7,
-        "eventos": [
-            "01.Fleming",
-            "03.Edwin",
-            "04.Fm",
-            "05.Bipolar",
-            "06.Micro",
-            "07.Mosfet",
-            "08.4004"
-        ]
-    },
-    "YD2BBH": {
-        "total_eventos": 1,
-        "eventos": [
-            "01.Fleming"
-        ]
-    },
-    "LU9EFF": {
-        "total_eventos": 9,
-        "eventos": [
-            "01.Fleming",
-            "02.Forest",
-            "03.Edwin",
-            "04.Fm",
-            "05.Bipolar",
-            "06.Micro",
-            "07.Mosfet",
-            "08.4004",
-            "09.Sdr"
-        ]
-    },
-    "9W8NNN": {
-        "total_eventos": 4,
-        "eventos": [
-            "01.Fleming",
-            "03.Edwin",
-            "04.Fm",
-            "06.Micro"
-        ]
-    },
-    "PP5PK": {
-        "total_eventos": 7,
-        "eventos": [
-            "01.Fleming",
-            "02.Forest",
-            "03.Edwin",
-            "04.Fm",
-            "05.Bipolar",
-            "06.Micro",
-            "08.4004"
-        ]
-    },
-    "LU2EQI": {
-        "total_eventos": 6,
-        "eventos": [
-            "01.Fleming",
-            "02.Forest",
-            "03.Edwin",
-            "04.Fm",
-            "05.Bipolar",
-            "06.Micro"
-        ]
-    },
-    "LU9DUV": {
-        "total_eventos": 9,
-        "eventos": [
-            "01.Fleming",
-            "02.Forest",
-            "03.Edwin",
-            "04.Fm",
-            "05.Bipolar",
-            "06.Micro",
-            "07.Mosfet",
-            "08.4004",
-            "09.Sdr"
-        ]
-    },
-    "YD4AAE": {
-        "total_eventos": 9,
-        "eventos": [
-            "01.Fleming",
-            "02.Forest",
-            "03.Edwin",
-            "04.Fm",
-            "05.Bipolar",
-            "06.Micro",
-            "07.Mosfet",
-            "08.4004",
-            "09.Sdr"
-        ]
-    },
-    "YD3AFS": {
-        "total_eventos": 7,
-        "eventos": [
-            "01.Fleming",
-            "03.Edwin",
-            "04.Fm",
-            "05.Bipolar",
-            "06.Micro",
-            "08.4004",
-            "09.Sdr"
-        ]
-    },
-    "YD6HMM": {
-        "total_eventos": 9,
-        "eventos": [
-            "01.Fleming",
-            "02.Forest",
-            "03.Edwin",
-            "04.Fm",
-            "05.Bipolar",
-            "06.Micro",
-            "07.Mosfet",
-            "08.4004",
-            "09.Sdr"
-        ]
-    },
-    "CX3JG": {
-        "total_eventos": 9,
-        "eventos": [
-            "01.Fleming",
-            "02.Forest",
-            "03.Edwin",
-            "04.Fm",
-            "05.Bipolar",
-            "06.Micro",
-            "07.Mosfet",
-            "08.4004",
-            "09.Sdr"
-        ]
-    },
     "LU6EGD": {
-        "total_eventos": 9,
+        "total_eventos": 10,
         "eventos": [
             "01.Fleming",
             "02.Forest",
@@ -241,7 +46,22 @@
             "06.Micro",
             "07.Mosfet",
             "08.4004",
-            "09.Sdr"
+            "09.Sdr",
+            "10.Nano"
+        ]
+    },
+    "PY2KMR": {
+        "total_eventos": 9,
+        "eventos": [
+            "01.Fleming",
+            "02.Forest",
+            "03.Edwin",
+            "04.Fm",
+            "05.Bipolar",
+            "06.Micro",
+            "07.Mosfet",
+            "09.Sdr",
+            "10.Nano"
         ]
     },
     "9W8RBR": {
@@ -260,26 +80,171 @@
             "04.Fm"
         ]
     },
-    "DO2FWS": {
-        "total_eventos": 2,
-        "eventos": [
-            "01.Fleming",
-            "02.Forest"
-        ]
-    },
-    "YD1AXK": {
-        "total_eventos": 1,
-        "eventos": [
-            "01.Fleming"
-        ]
-    },
     "TA7HF": {
         "total_eventos": 1,
         "eventos": [
             "01.Fleming"
         ]
     },
-    "PY2KMR": {
+    "YC2UAI": {
+        "total_eventos": 10,
+        "eventos": [
+            "01.Fleming",
+            "02.Forest",
+            "03.Edwin",
+            "04.Fm",
+            "05.Bipolar",
+            "06.Micro",
+            "07.Mosfet",
+            "08.4004",
+            "09.Sdr",
+            "10.Nano"
+        ]
+    },
+    "CX3JG": {
+        "total_eventos": 10,
+        "eventos": [
+            "01.Fleming",
+            "02.Forest",
+            "03.Edwin",
+            "04.Fm",
+            "05.Bipolar",
+            "06.Micro",
+            "07.Mosfet",
+            "08.4004",
+            "09.Sdr",
+            "10.Nano"
+        ]
+    },
+    "YD2BBH": {
+        "total_eventos": 1,
+        "eventos": [
+            "01.Fleming"
+        ]
+    },
+    "YD4AAE": {
+        "total_eventos": 10,
+        "eventos": [
+            "01.Fleming",
+            "02.Forest",
+            "03.Edwin",
+            "04.Fm",
+            "05.Bipolar",
+            "06.Micro",
+            "07.Mosfet",
+            "08.4004",
+            "09.Sdr",
+            "10.Nano"
+        ]
+    },
+    "DO1FFO": {
+        "total_eventos": 7,
+        "eventos": [
+            "01.Fleming",
+            "03.Edwin",
+            "04.Fm",
+            "05.Bipolar",
+            "06.Micro",
+            "07.Mosfet",
+            "08.4004"
+        ]
+    },
+    "YD3AFS": {
+        "total_eventos": 8,
+        "eventos": [
+            "01.Fleming",
+            "03.Edwin",
+            "04.Fm",
+            "05.Bipolar",
+            "06.Micro",
+            "08.4004",
+            "09.Sdr",
+            "10.Nano"
+        ]
+    },
+    "YD2VKR": {
+        "total_eventos": 2,
+        "eventos": [
+            "01.Fleming",
+            "04.Fm"
+        ]
+    },
+    "YD2VLD": {
+        "total_eventos": 6,
+        "eventos": [
+            "01.Fleming",
+            "03.Edwin",
+            "05.Bipolar",
+            "06.Micro",
+            "09.Sdr",
+            "10.Nano"
+        ]
+    },
+    "LU9TRL": {
+        "total_eventos": 10,
+        "eventos": [
+            "01.Fleming",
+            "02.Forest",
+            "03.Edwin",
+            "04.Fm",
+            "05.Bipolar",
+            "06.Micro",
+            "07.Mosfet",
+            "08.4004",
+            "09.Sdr",
+            "10.Nano"
+        ]
+    },
+    "YD6HHD": {
+        "total_eventos": 5,
+        "eventos": [
+            "01.Fleming",
+            "06.Micro",
+            "07.Mosfet",
+            "08.4004",
+            "09.Sdr"
+        ]
+    },
+    "KP4LCA": {
+        "total_eventos": 10,
+        "eventos": [
+            "01.Fleming",
+            "02.Forest",
+            "03.Edwin",
+            "04.Fm",
+            "05.Bipolar",
+            "06.Micro",
+            "07.Mosfet",
+            "08.4004",
+            "09.Sdr",
+            "10.Nano"
+        ]
+    },
+    "YG1CBG": {
+        "total_eventos": 10,
+        "eventos": [
+            "01.Fleming",
+            "02.Forest",
+            "03.Edwin",
+            "04.Fm",
+            "05.Bipolar",
+            "06.Micro",
+            "07.Mosfet",
+            "08.4004",
+            "09.Sdr",
+            "10.Nano"
+        ]
+    },
+    "9W3EZY": {
+        "total_eventos": 4,
+        "eventos": [
+            "01.Fleming",
+            "03.Edwin",
+            "04.Fm",
+            "06.Micro"
+        ]
+    },
+    "PP5PK": {
         "total_eventos": 8,
         "eventos": [
             "01.Fleming",
@@ -288,12 +253,12 @@
             "04.Fm",
             "05.Bipolar",
             "06.Micro",
-            "07.Mosfet",
-            "09.Sdr"
+            "08.4004",
+            "10.Nano"
         ]
     },
-    "CX2TG": {
-        "total_eventos": 9,
+    "CA4FAX": {
+        "total_eventos": 10,
         "eventos": [
             "01.Fleming",
             "02.Forest",
@@ -303,11 +268,27 @@
             "06.Micro",
             "07.Mosfet",
             "08.4004",
-            "09.Sdr"
+            "09.Sdr",
+            "10.Nano"
+        ]
+    },
+    "YD6HMM": {
+        "total_eventos": 10,
+        "eventos": [
+            "01.Fleming",
+            "02.Forest",
+            "03.Edwin",
+            "04.Fm",
+            "05.Bipolar",
+            "06.Micro",
+            "07.Mosfet",
+            "08.4004",
+            "09.Sdr",
+            "10.Nano"
         ]
     },
     "LW3DFA": {
-        "total_eventos": 9,
+        "total_eventos": 10,
         "eventos": [
             "01.Fleming",
             "02.Forest",
@@ -317,10 +298,11 @@
             "06.Micro",
             "07.Mosfet",
             "08.4004",
-            "09.Sdr"
+            "09.Sdr",
+            "10.Nano"
         ]
     },
-    "9W3EZY": {
+    "9W8NNN": {
         "total_eventos": 4,
         "eventos": [
             "01.Fleming",
@@ -343,54 +325,52 @@
             "09.Sdr"
         ]
     },
+    "LU9EFF": {
+        "total_eventos": 10,
+        "eventos": [
+            "01.Fleming",
+            "02.Forest",
+            "03.Edwin",
+            "04.Fm",
+            "05.Bipolar",
+            "06.Micro",
+            "07.Mosfet",
+            "08.4004",
+            "09.Sdr",
+            "10.Nano"
+        ]
+    },
+    "YD3ACK": {
+        "total_eventos": 1,
+        "eventos": [
+            "01.Fleming"
+        ]
+    },
     "YD6ASL": {
+        "total_eventos": 9,
+        "eventos": [
+            "01.Fleming",
+            "02.Forest",
+            "03.Edwin",
+            "04.Fm",
+            "05.Bipolar",
+            "06.Micro",
+            "07.Mosfet",
+            "08.4004",
+            "10.Nano"
+        ]
+    },
+    "CO5ABC": {
         "total_eventos": 8,
         "eventos": [
             "01.Fleming",
-            "02.Forest",
-            "03.Edwin",
-            "04.Fm",
-            "05.Bipolar",
-            "06.Micro",
-            "07.Mosfet",
-            "08.4004"
-        ]
-    },
-    "LU5VRN": {
-        "total_eventos": 4,
-        "eventos": [
-            "01.Fleming",
-            "05.Bipolar",
-            "07.Mosfet",
-            "08.4004"
-        ]
-    },
-    "KP4LCA": {
-        "total_eventos": 9,
-        "eventos": [
-            "01.Fleming",
-            "02.Forest",
-            "03.Edwin",
             "04.Fm",
             "05.Bipolar",
             "06.Micro",
             "07.Mosfet",
             "08.4004",
-            "09.Sdr"
-        ]
-    },
-    "YD6HWZ": {
-        "total_eventos": 9,
-        "eventos": [
-            "01.Fleming",
-            "02.Forest",
-            "03.Edwin",
-            "04.Fm",
-            "05.Bipolar",
-            "06.Micro",
-            "07.Mosfet",
-            "08.4004",
-            "09.Sdr"
+            "09.Sdr",
+            "10.Nano"
         ]
     },
     "TA2KMG": {
@@ -399,24 +379,21 @@
             "01.Fleming"
         ]
     },
-    "LU7QAY": {
-        "total_eventos": 8,
-        "eventos": [
-            "01.Fleming",
-            "02.Forest",
-            "03.Edwin",
-            "04.Fm",
-            "05.Bipolar",
-            "06.Micro",
-            "07.Mosfet",
-            "08.4004"
-        ]
-    },
-    "YD2VKR": {
+    "DO2FWS": {
         "total_eventos": 2,
         "eventos": [
             "01.Fleming",
-            "04.Fm"
+            "02.Forest"
+        ]
+    },
+    "LU5VRN": {
+        "total_eventos": 5,
+        "eventos": [
+            "01.Fleming",
+            "05.Bipolar",
+            "07.Mosfet",
+            "08.4004",
+            "10.Nano"
         ]
     },
     "YD6AOR": {
@@ -428,16 +405,24 @@
             "04.Fm"
         ]
     },
-    "CO5ABC": {
-        "total_eventos": 7,
+    "LU7QAY": {
+        "total_eventos": 9,
         "eventos": [
             "01.Fleming",
+            "02.Forest",
+            "03.Edwin",
             "04.Fm",
             "05.Bipolar",
             "06.Micro",
             "07.Mosfet",
             "08.4004",
-            "09.Sdr"
+            "10.Nano"
+        ]
+    },
+    "YD1AXK": {
+        "total_eventos": 1,
+        "eventos": [
+            "01.Fleming"
         ]
     },
     "YD6AXX": {
@@ -452,8 +437,46 @@
             "09.Sdr"
         ]
     },
-    "TA3CKY": {
-        "total_eventos": 7,
+    "LU9DUV": {
+        "total_eventos": 10,
+        "eventos": [
+            "01.Fleming",
+            "02.Forest",
+            "03.Edwin",
+            "04.Fm",
+            "05.Bipolar",
+            "06.Micro",
+            "07.Mosfet",
+            "08.4004",
+            "09.Sdr",
+            "10.Nano"
+        ]
+    },
+    "YD6HWZ": {
+        "total_eventos": 10,
+        "eventos": [
+            "01.Fleming",
+            "02.Forest",
+            "03.Edwin",
+            "04.Fm",
+            "05.Bipolar",
+            "06.Micro",
+            "07.Mosfet",
+            "08.4004",
+            "09.Sdr",
+            "10.Nano"
+        ]
+    },
+    "YC6ANO": {
+        "total_eventos": 3,
+        "eventos": [
+            "01.Fleming",
+            "03.Edwin",
+            "04.Fm"
+        ]
+    },
+    "LU1XLI": {
+        "total_eventos": 9,
         "eventos": [
             "02.Forest",
             "03.Edwin",
@@ -461,7 +484,119 @@
             "05.Bipolar",
             "06.Micro",
             "07.Mosfet",
-            "08.4004"
+            "08.4004",
+            "09.Sdr",
+            "10.Nano"
+        ]
+    },
+    "CA4SVL": {
+        "total_eventos": 1,
+        "eventos": [
+            "02.Forest"
+        ]
+    },
+    "TA3CKY": {
+        "total_eventos": 8,
+        "eventos": [
+            "02.Forest",
+            "03.Edwin",
+            "04.Fm",
+            "05.Bipolar",
+            "06.Micro",
+            "07.Mosfet",
+            "08.4004",
+            "10.Nano"
+        ]
+    },
+    "EA8CXW": {
+        "total_eventos": 9,
+        "eventos": [
+            "02.Forest",
+            "03.Edwin",
+            "04.Fm",
+            "05.Bipolar",
+            "06.Micro",
+            "07.Mosfet",
+            "08.4004",
+            "09.Sdr",
+            "10.Nano"
+        ]
+    },
+    "EA5KBS": {
+        "total_eventos": 9,
+        "eventos": [
+            "02.Forest",
+            "03.Edwin",
+            "04.Fm",
+            "05.Bipolar",
+            "06.Micro",
+            "07.Mosfet",
+            "08.4004",
+            "09.Sdr",
+            "10.Nano"
+        ]
+    },
+    "YG3EKK": {
+        "total_eventos": 9,
+        "eventos": [
+            "02.Forest",
+            "03.Edwin",
+            "04.Fm",
+            "05.Bipolar",
+            "06.Micro",
+            "07.Mosfet",
+            "08.4004",
+            "09.Sdr",
+            "10.Nano"
+        ]
+    },
+    "YD6ALG": {
+        "total_eventos": 3,
+        "eventos": [
+            "02.Forest",
+            "03.Edwin",
+            "04.Fm"
+        ]
+    },
+    "YV5GHW": {
+        "total_eventos": 9,
+        "eventos": [
+            "02.Forest",
+            "03.Edwin",
+            "04.Fm",
+            "05.Bipolar",
+            "06.Micro",
+            "07.Mosfet",
+            "08.4004",
+            "09.Sdr",
+            "10.Nano"
+        ]
+    },
+    "CA3PVF": {
+        "total_eventos": 8,
+        "eventos": [
+            "02.Forest",
+            "04.Fm",
+            "05.Bipolar",
+            "06.Micro",
+            "07.Mosfet",
+            "08.4004",
+            "09.Sdr",
+            "10.Nano"
+        ]
+    },
+    "LW7EDH": {
+        "total_eventos": 9,
+        "eventos": [
+            "02.Forest",
+            "03.Edwin",
+            "04.Fm",
+            "05.Bipolar",
+            "06.Micro",
+            "07.Mosfet",
+            "08.4004",
+            "09.Sdr",
+            "10.Nano"
         ]
     },
     "YD6ASS": {
@@ -471,106 +606,106 @@
             "04.Fm"
         ]
     },
-    "YB3UNG": {
+    "DK5TTB": {
+        "total_eventos": 8,
+        "eventos": [
+            "02.Forest",
+            "03.Edwin",
+            "04.Fm",
+            "06.Micro",
+            "07.Mosfet",
+            "08.4004",
+            "09.Sdr",
+            "10.Nano"
+        ]
+    },
+    "VU25RK": {
+        "total_eventos": 6,
+        "eventos": [
+            "02.Forest",
+            "04.Fm",
+            "07.Mosfet",
+            "08.4004",
+            "09.Sdr",
+            "10.Nano"
+        ]
+    },
+    "HC1FQ": {
+        "total_eventos": 8,
+        "eventos": [
+            "02.Forest",
+            "04.Fm",
+            "05.Bipolar",
+            "06.Micro",
+            "07.Mosfet",
+            "08.4004",
+            "09.Sdr",
+            "10.Nano"
+        ]
+    },
+    "YD3HNL": {
+        "total_eventos": 9,
+        "eventos": [
+            "02.Forest",
+            "03.Edwin",
+            "04.Fm",
+            "05.Bipolar",
+            "06.Micro",
+            "07.Mosfet",
+            "08.4004",
+            "09.Sdr",
+            "10.Nano"
+        ]
+    },
+    "LU2XCV": {
+        "total_eventos": 9,
+        "eventos": [
+            "02.Forest",
+            "03.Edwin",
+            "04.Fm",
+            "05.Bipolar",
+            "06.Micro",
+            "07.Mosfet",
+            "08.4004",
+            "09.Sdr",
+            "10.Nano"
+        ]
+    },
+    "CA3MKF": {
+        "total_eventos": 2,
+        "eventos": [
+            "02.Forest",
+            "03.Edwin"
+        ]
+    },
+    "CE4JWI": {
+        "total_eventos": 7,
+        "eventos": [
+            "02.Forest",
+            "03.Edwin",
+            "06.Micro",
+            "07.Mosfet",
+            "08.4004",
+            "09.Sdr",
+            "10.Nano"
+        ]
+    },
+    "YD6AOH": {
         "total_eventos": 1,
         "eventos": [
             "02.Forest"
         ]
     },
-    "YC0ASW": {
-        "total_eventos": 5,
+    "PU2BFG": {
+        "total_eventos": 7,
         "eventos": [
             "02.Forest",
             "03.Edwin",
-            "04.Fm",
-            "07.Mosfet",
-            "08.4004"
-        ]
-    },
-    "YG3FLB": {
-        "total_eventos": 8,
-        "eventos": [
-            "02.Forest",
-            "03.Edwin",
-            "04.Fm",
             "05.Bipolar",
             "06.Micro",
             "07.Mosfet",
-            "08.4004",
-            "09.Sdr"
-        ]
-    },
-    "HC1Y": {
-        "total_eventos": 8,
-        "eventos": [
-            "02.Forest",
-            "03.Edwin",
-            "04.Fm",
-            "05.Bipolar",
-            "06.Micro",
-            "07.Mosfet",
-            "08.4004",
-            "09.Sdr"
-        ]
-    },
-    "CE4JWI": {
-        "total_eventos": 6,
-        "eventos": [
-            "02.Forest",
-            "03.Edwin",
-            "06.Micro",
-            "07.Mosfet",
-            "08.4004",
-            "09.Sdr"
-        ]
-    },
-    "VU25RK": {
-        "total_eventos": 5,
-        "eventos": [
-            "02.Forest",
-            "04.Fm",
-            "07.Mosfet",
-            "08.4004",
-            "09.Sdr"
-        ]
-    },
-    "YG3EKK": {
-        "total_eventos": 8,
-        "eventos": [
-            "02.Forest",
-            "03.Edwin",
-            "04.Fm",
-            "05.Bipolar",
-            "06.Micro",
-            "07.Mosfet",
-            "08.4004",
-            "09.Sdr"
-        ]
-    },
-    "YD3HNL": {
-        "total_eventos": 8,
-        "eventos": [
-            "02.Forest",
-            "03.Edwin",
-            "04.Fm",
-            "05.Bipolar",
-            "06.Micro",
-            "07.Mosfet",
-            "08.4004",
-            "09.Sdr"
-        ]
-    },
-    "KE4PIC": {
-        "total_eventos": 8,
-        "eventos": [
-            "02.Forest",
-            "03.Edwin",
-            "04.Fm",
-            "05.Bipolar",
-            "06.Micro",
-            "07.Mosfet",
-            "08.4004",
-            "09.Sdr"
+            "09.Sdr",
+            "10.Nano"
         ]
     },
     "DL5XL": {
@@ -581,14 +716,8 @@
             "05.Bipolar"
         ]
     },
-    "OA4DVG": {
-        "total_eventos": 1,
-        "eventos": [
-            "02.Forest"
-        ]
-    },
-    "W4CVT": {
-        "total_eventos": 8,
+    "KE4PIC": {
+        "total_eventos": 9,
         "eventos": [
             "02.Forest",
             "03.Edwin",
@@ -597,64 +726,8 @@
             "06.Micro",
             "07.Mosfet",
             "08.4004",
-            "09.Sdr"
-        ]
-    },
-    "CA3PVF": {
-        "total_eventos": 7,
-        "eventos": [
-            "02.Forest",
-            "04.Fm",
-            "05.Bipolar",
-            "06.Micro",
-            "07.Mosfet",
-            "08.4004",
-            "09.Sdr"
-        ]
-    },
-    "YD6AOH": {
-        "total_eventos": 1,
-        "eventos": [
-            "02.Forest"
-        ]
-    },
-    "LU2XCV": {
-        "total_eventos": 8,
-        "eventos": [
-            "02.Forest",
-            "03.Edwin",
-            "04.Fm",
-            "05.Bipolar",
-            "06.Micro",
-            "07.Mosfet",
-            "08.4004",
-            "09.Sdr"
-        ]
-    },
-    "YV5GHW": {
-        "total_eventos": 8,
-        "eventos": [
-            "02.Forest",
-            "03.Edwin",
-            "04.Fm",
-            "05.Bipolar",
-            "06.Micro",
-            "07.Mosfet",
-            "08.4004",
-            "09.Sdr"
-        ]
-    },
-    "LW7EDH": {
-        "total_eventos": 8,
-        "eventos": [
-            "02.Forest",
-            "03.Edwin",
-            "04.Fm",
-            "05.Bipolar",
-            "06.Micro",
-            "07.Mosfet",
-            "08.4004",
-            "09.Sdr"
+            "09.Sdr",
+            "10.Nano"
         ]
     },
     "LU4FGS": {
@@ -668,47 +741,17 @@
             "07.Mosfet"
         ]
     },
-    "CA3MKF": {
-        "total_eventos": 2,
-        "eventos": [
-            "02.Forest",
-            "03.Edwin"
-        ]
-    },
-    "HC3RJ": {
-        "total_eventos": 8,
-        "eventos": [
-            "02.Forest",
-            "03.Edwin",
-            "04.Fm",
-            "05.Bipolar",
-            "06.Micro",
-            "07.Mosfet",
-            "08.4004",
-            "09.Sdr"
-        ]
-    },
     "HJ7OZ": {
-        "total_eventos": 4,
+        "total_eventos": 5,
         "eventos": [
             "02.Forest",
             "04.Fm",
             "06.Micro",
-            "09.Sdr"
+            "09.Sdr",
+            "10.Nano"
         ]
     },
-    "PU2BFG": {
-        "total_eventos": 6,
-        "eventos": [
-            "02.Forest",
-            "03.Edwin",
-            "05.Bipolar",
-            "06.Micro",
-            "07.Mosfet",
-            "09.Sdr"
-        ]
-    },
-    "EA8CXW": {
+    "EA3JBB": {
         "total_eventos": 8,
         "eventos": [
             "02.Forest",
@@ -716,13 +759,13 @@
             "04.Fm",
             "05.Bipolar",
             "06.Micro",
-            "07.Mosfet",
             "08.4004",
-            "09.Sdr"
+            "09.Sdr",
+            "10.Nano"
         ]
     },
-    "YG3COM": {
-        "total_eventos": 8,
+    "HC1Y": {
+        "total_eventos": 9,
         "eventos": [
             "02.Forest",
             "03.Edwin",
@@ -731,58 +774,14 @@
             "06.Micro",
             "07.Mosfet",
             "08.4004",
-            "09.Sdr"
+            "09.Sdr",
+            "10.Nano"
         ]
     },
-    "YD6ALG": {
-        "total_eventos": 3,
-        "eventos": [
-            "02.Forest",
-            "03.Edwin",
-            "04.Fm"
-        ]
-    },
-    "DK5TTB": {
-        "total_eventos": 7,
-        "eventos": [
-            "02.Forest",
-            "03.Edwin",
-            "04.Fm",
-            "06.Micro",
-            "07.Mosfet",
-            "08.4004",
-            "09.Sdr"
-        ]
-    },
-    "HC1FQ": {
-        "total_eventos": 7,
-        "eventos": [
-            "02.Forest",
-            "04.Fm",
-            "05.Bipolar",
-            "06.Micro",
-            "07.Mosfet",
-            "08.4004",
-            "09.Sdr"
-        ]
-    },
-    "CA4SVL": {
+    "OA4DVG": {
         "total_eventos": 1,
         "eventos": [
             "02.Forest"
-        ]
-    },
-    "LU1XLI": {
-        "total_eventos": 8,
-        "eventos": [
-            "02.Forest",
-            "03.Edwin",
-            "04.Fm",
-            "05.Bipolar",
-            "06.Micro",
-            "07.Mosfet",
-            "08.4004",
-            "09.Sdr"
         ]
     },
     "HC3RB": {
@@ -797,16 +796,52 @@
             "09.Sdr"
         ]
     },
-    "EA3JBB": {
-        "total_eventos": 7,
+    "YG3FLB": {
+        "total_eventos": 9,
         "eventos": [
             "02.Forest",
             "03.Edwin",
             "04.Fm",
             "05.Bipolar",
             "06.Micro",
+            "07.Mosfet",
             "08.4004",
-            "09.Sdr"
+            "09.Sdr",
+            "10.Nano"
+        ]
+    },
+    "DH3AX": {
+        "total_eventos": 9,
+        "eventos": [
+            "02.Forest",
+            "03.Edwin",
+            "04.Fm",
+            "05.Bipolar",
+            "06.Micro",
+            "07.Mosfet",
+            "08.4004",
+            "09.Sdr",
+            "10.Nano"
+        ]
+    },
+    "W4CVT": {
+        "total_eventos": 9,
+        "eventos": [
+            "02.Forest",
+            "03.Edwin",
+            "04.Fm",
+            "05.Bipolar",
+            "06.Micro",
+            "07.Mosfet",
+            "08.4004",
+            "09.Sdr",
+            "10.Nano"
+        ]
+    },
+    "YB3UNG": {
+        "total_eventos": 1,
+        "eventos": [
+            "02.Forest"
         ]
     },
     "LU1HFE": {
@@ -816,8 +851,8 @@
             "09.Sdr"
         ]
     },
-    "DH3AX": {
-        "total_eventos": 8,
+    "HC3RJ": {
+        "total_eventos": 9,
         "eventos": [
             "02.Forest",
             "03.Edwin",
@@ -826,11 +861,12 @@
             "06.Micro",
             "07.Mosfet",
             "08.4004",
-            "09.Sdr"
+            "09.Sdr",
+            "10.Nano"
         ]
     },
-    "EA5KBS": {
-        "total_eventos": 8,
+    "YG3COM": {
+        "total_eventos": 9,
         "eventos": [
             "02.Forest",
             "03.Edwin",
@@ -839,168 +875,62 @@
             "06.Micro",
             "07.Mosfet",
             "08.4004",
-            "09.Sdr"
+            "09.Sdr",
+            "10.Nano"
         ]
     },
-    "EA1KBI": {
-        "total_eventos": 5,
+    "YC0ASW": {
+        "total_eventos": 6,
         "eventos": [
+            "02.Forest",
             "03.Edwin",
             "04.Fm",
-            "05.Bipolar",
-            "06.Micro",
-            "09.Sdr"
+            "07.Mosfet",
+            "08.4004",
+            "10.Nano"
         ]
     },
-    "EA7LKN": {
-        "total_eventos": 3,
-        "eventos": [
-            "03.Edwin",
-            "04.Fm",
-            "06.Micro"
-        ]
-    },
-    "YD2UMH": {
-        "total_eventos": 4,
-        "eventos": [
-            "03.Edwin",
-            "04.Fm",
-            "05.Bipolar",
-            "09.Sdr"
-        ]
-    },
-    "LU5EQG": {
-        "total_eventos": 3,
-        "eventos": [
-            "03.Edwin",
-            "04.Fm",
-            "08.4004"
-        ]
-    },
-    "YD3ATQ": {
+    "PY1RV": {
         "total_eventos": 6,
         "eventos": [
             "03.Edwin",
             "04.Fm",
+            "05.Bipolar",
             "06.Micro",
             "07.Mosfet",
-            "08.4004",
-            "09.Sdr"
+            "10.Nano"
         ]
     },
-    "YC1IVW": {
-        "total_eventos": 4,
-        "eventos": [
-            "03.Edwin",
-            "04.Fm",
-            "08.4004",
-            "09.Sdr"
-        ]
-    },
-    "PU4RDM": {
-        "total_eventos": 4,
-        "eventos": [
-            "03.Edwin",
-            "04.Fm",
-            "05.Bipolar",
-            "06.Micro"
-        ]
-    },
-    "LU4EOU": {
+    "PY4EO": {
         "total_eventos": 7,
         "eventos": [
             "03.Edwin",
             "04.Fm",
+            "06.Micro",
+            "07.Mosfet",
+            "08.4004",
+            "09.Sdr",
+            "10.Nano"
+        ]
+    },
+    "EA1AUM": {
+        "total_eventos": 8,
+        "eventos": [
+            "03.Edwin",
+            "04.Fm",
             "05.Bipolar",
             "06.Micro",
             "07.Mosfet",
             "08.4004",
-            "09.Sdr"
-        ]
-    },
-    "YD6ATL": {
-        "total_eventos": 6,
-        "eventos": [
-            "03.Edwin",
-            "04.Fm",
-            "05.Bipolar",
-            "06.Micro",
-            "07.Mosfet",
-            "08.4004"
-        ]
-    },
-    "YD0BQO": {
-        "total_eventos": 2,
-        "eventos": [
-            "03.Edwin",
-            "06.Micro"
-        ]
-    },
-    "ZS2OK": {
-        "total_eventos": 2,
-        "eventos": [
-            "03.Edwin",
-            "04.Fm"
-        ]
-    },
-    "YD7VTG": {
-        "total_eventos": 1,
-        "eventos": [
-            "03.Edwin"
-        ]
-    },
-    "PY5TJ": {
-        "total_eventos": 1,
-        "eventos": [
-            "03.Edwin"
-        ]
-    },
-    "LW1DOW": {
-        "total_eventos": 3,
-        "eventos": [
-            "03.Edwin",
-            "04.Fm",
-            "05.Bipolar"
-        ]
-    },
-    "PY4EO": {
-        "total_eventos": 6,
-        "eventos": [
-            "03.Edwin",
-            "04.Fm",
-            "06.Micro",
-            "07.Mosfet",
-            "08.4004",
-            "09.Sdr"
-        ]
-    },
-    "HJ3HAG": {
-        "total_eventos": 1,
-        "eventos": [
-            "03.Edwin"
+            "09.Sdr",
+            "10.Nano"
         ]
     },
     "KR4OUK": {
-        "total_eventos": 1,
-        "eventos": [
-            "03.Edwin"
-        ]
-    },
-    "EA3FJT": {
-        "total_eventos": 6,
+        "total_eventos": 2,
         "eventos": [
             "03.Edwin",
-            "04.Fm",
-            "05.Bipolar",
-            "06.Micro",
-            "07.Mosfet",
-            "09.Sdr"
-        ]
-    },
-    "YC2UGE": {
-        "total_eventos": 1,
-        "eventos": [
-            "03.Edwin"
+            "10.Nano"
         ]
     },
     "PY5POL": {
@@ -1018,16 +948,137 @@
             "06.Micro"
         ]
     },
-    "PY5SG": {
+    "YD2UMH": {
+        "total_eventos": 4,
+        "eventos": [
+            "03.Edwin",
+            "04.Fm",
+            "05.Bipolar",
+            "09.Sdr"
+        ]
+    },
+    "EA7FP": {
+        "total_eventos": 8,
+        "eventos": [
+            "03.Edwin",
+            "04.Fm",
+            "05.Bipolar",
+            "06.Micro",
+            "07.Mosfet",
+            "08.4004",
+            "09.Sdr",
+            "10.Nano"
+        ]
+    },
+    "PU4RDM": {
+        "total_eventos": 4,
+        "eventos": [
+            "03.Edwin",
+            "04.Fm",
+            "05.Bipolar",
+            "06.Micro"
+        ]
+    },
+    "EA1KBI": {
+        "total_eventos": 6,
+        "eventos": [
+            "03.Edwin",
+            "04.Fm",
+            "05.Bipolar",
+            "06.Micro",
+            "09.Sdr",
+            "10.Nano"
+        ]
+    },
+    "PU2MUS": {
+        "total_eventos": 2,
+        "eventos": [
+            "03.Edwin",
+            "08.4004"
+        ]
+    },
+    "YD6ATL": {
+        "total_eventos": 6,
+        "eventos": [
+            "03.Edwin",
+            "04.Fm",
+            "05.Bipolar",
+            "06.Micro",
+            "07.Mosfet",
+            "08.4004"
+        ]
+    },
+    "ZS2OK": {
+        "total_eventos": 2,
+        "eventos": [
+            "03.Edwin",
+            "04.Fm"
+        ]
+    },
+    "YC2UGE": {
         "total_eventos": 1,
         "eventos": [
             "03.Edwin"
+        ]
+    },
+    "EA7LKN": {
+        "total_eventos": 3,
+        "eventos": [
+            "03.Edwin",
+            "04.Fm",
+            "06.Micro"
+        ]
+    },
+    "YD7VTG": {
+        "total_eventos": 1,
+        "eventos": [
+            "03.Edwin"
+        ]
+    },
+    "PY5TJ": {
+        "total_eventos": 1,
+        "eventos": [
+            "03.Edwin"
+        ]
+    },
+    "YC1IVW": {
+        "total_eventos": 4,
+        "eventos": [
+            "03.Edwin",
+            "04.Fm",
+            "08.4004",
+            "09.Sdr"
+        ]
+    },
+    "YD6SRR": {
+        "total_eventos": 8,
+        "eventos": [
+            "03.Edwin",
+            "04.Fm",
+            "05.Bipolar",
+            "06.Micro",
+            "07.Mosfet",
+            "08.4004",
+            "09.Sdr",
+            "10.Nano"
         ]
     },
     "YE3ESW": {
         "total_eventos": 1,
         "eventos": [
             "03.Edwin"
+        ]
+    },
+    "EA3FJT": {
+        "total_eventos": 7,
+        "eventos": [
+            "03.Edwin",
+            "04.Fm",
+            "05.Bipolar",
+            "06.Micro",
+            "07.Mosfet",
+            "09.Sdr",
+            "10.Nano"
         ]
     },
     "WP4TZM": {
@@ -1042,52 +1093,23 @@
             "09.Sdr"
         ]
     },
-    "EA1AUM": {
-        "total_eventos": 7,
+    "HJ3HAG": {
+        "total_eventos": 1,
         "eventos": [
-            "03.Edwin",
-            "04.Fm",
-            "05.Bipolar",
-            "06.Micro",
-            "07.Mosfet",
-            "08.4004",
-            "09.Sdr"
+            "03.Edwin"
         ]
     },
-    "YD6SRR": {
-        "total_eventos": 7,
+    "YD0BQO": {
+        "total_eventos": 2,
         "eventos": [
             "03.Edwin",
-            "04.Fm",
-            "05.Bipolar",
-            "06.Micro",
-            "07.Mosfet",
-            "08.4004",
-            "09.Sdr"
+            "06.Micro"
         ]
     },
-    "SP1RAC": {
-        "total_eventos": 7,
+    "PY5SG": {
+        "total_eventos": 1,
         "eventos": [
-            "03.Edwin",
-            "04.Fm",
-            "05.Bipolar",
-            "06.Micro",
-            "07.Mosfet",
-            "08.4004",
-            "09.Sdr"
-        ]
-    },
-    "EA7FP": {
-        "total_eventos": 7,
-        "eventos": [
-            "03.Edwin",
-            "04.Fm",
-            "05.Bipolar",
-            "06.Micro",
-            "07.Mosfet",
-            "08.4004",
-            "09.Sdr"
+            "03.Edwin"
         ]
     },
     "EB5IRA": {
@@ -1098,31 +1120,110 @@
             "09.Sdr"
         ]
     },
-    "PU2MUS": {
-        "total_eventos": 2,
+    "LU5EQG": {
+        "total_eventos": 3,
         "eventos": [
             "03.Edwin",
+            "04.Fm",
             "08.4004"
         ]
     },
-    "PY1RV": {
-        "total_eventos": 5,
+    "LU4EOU": {
+        "total_eventos": 8,
         "eventos": [
             "03.Edwin",
             "04.Fm",
             "05.Bipolar",
             "06.Micro",
-            "07.Mosfet"
+            "07.Mosfet",
+            "08.4004",
+            "09.Sdr",
+            "10.Nano"
         ]
     },
-    "OA4DOS": {
-        "total_eventos": 5,
+    "YD3ATQ": {
+        "total_eventos": 6,
+        "eventos": [
+            "03.Edwin",
+            "04.Fm",
+            "06.Micro",
+            "07.Mosfet",
+            "08.4004",
+            "09.Sdr"
+        ]
+    },
+    "SP1RAC": {
+        "total_eventos": 8,
+        "eventos": [
+            "03.Edwin",
+            "04.Fm",
+            "05.Bipolar",
+            "06.Micro",
+            "07.Mosfet",
+            "08.4004",
+            "09.Sdr",
+            "10.Nano"
+        ]
+    },
+    "LW1DOW": {
+        "total_eventos": 3,
+        "eventos": [
+            "03.Edwin",
+            "04.Fm",
+            "05.Bipolar"
+        ]
+    },
+    "DA2SE": {
+        "total_eventos": 1,
+        "eventos": [
+            "04.Fm"
+        ]
+    },
+    "YD6ASC": {
+        "total_eventos": 1,
+        "eventos": [
+            "04.Fm"
+        ]
+    },
+    "HR2LED": {
+        "total_eventos": 7,
         "eventos": [
             "04.Fm",
             "05.Bipolar",
             "06.Micro",
             "07.Mosfet",
-            "09.Sdr"
+            "08.4004",
+            "09.Sdr",
+            "10.Nano"
+        ]
+    },
+    "YD6AAE": {
+        "total_eventos": 3,
+        "eventos": [
+            "04.Fm",
+            "06.Micro",
+            "10.Nano"
+        ]
+    },
+    "XE2JJC": {
+        "total_eventos": 3,
+        "eventos": [
+            "04.Fm",
+            "05.Bipolar",
+            "06.Micro"
+        ]
+    },
+    "YY3CCL": {
+        "total_eventos": 2,
+        "eventos": [
+            "04.Fm",
+            "05.Bipolar"
+        ]
+    },
+    "YC6AEE": {
+        "total_eventos": 1,
+        "eventos": [
+            "04.Fm"
         ]
     },
     "YB0TNS": {
@@ -1131,7 +1232,100 @@
             "04.Fm"
         ]
     },
-    "KG4TRV": {
+    "CE7SOX": {
+        "total_eventos": 7,
+        "eventos": [
+            "04.Fm",
+            "05.Bipolar",
+            "06.Micro",
+            "07.Mosfet",
+            "08.4004",
+            "09.Sdr",
+            "10.Nano"
+        ]
+    },
+    "LU8HRC": {
+        "total_eventos": 3,
+        "eventos": [
+            "04.Fm",
+            "08.4004",
+            "10.Nano"
+        ]
+    },
+    "HC2LL": {
+        "total_eventos": 1,
+        "eventos": [
+            "04.Fm"
+        ]
+    },
+    "YB2XLM": {
+        "total_eventos": 1,
+        "eventos": [
+            "04.Fm"
+        ]
+    },
+    "CA3EQX": {
+        "total_eventos": 6,
+        "eventos": [
+            "04.Fm",
+            "05.Bipolar",
+            "06.Micro",
+            "07.Mosfet",
+            "09.Sdr",
+            "10.Nano"
+        ]
+    },
+    "OA4EAN": {
+        "total_eventos": 1,
+        "eventos": [
+            "04.Fm"
+        ]
+    },
+    "YY6RTJ": {
+        "total_eventos": 2,
+        "eventos": [
+            "04.Fm",
+            "08.4004"
+        ]
+    },
+    "EB4EWI": {
+        "total_eventos": 3,
+        "eventos": [
+            "04.Fm",
+            "05.Bipolar",
+            "06.Micro"
+        ]
+    },
+    "YD6BUP": {
+        "total_eventos": 2,
+        "eventos": [
+            "04.Fm",
+            "05.Bipolar"
+        ]
+    },
+    "EA1FIR": {
+        "total_eventos": 5,
+        "eventos": [
+            "04.Fm",
+            "06.Micro",
+            "07.Mosfet",
+            "08.4004",
+            "09.Sdr"
+        ]
+    },
+    "YN1ZJK": {
+        "total_eventos": 7,
+        "eventos": [
+            "04.Fm",
+            "05.Bipolar",
+            "06.Micro",
+            "07.Mosfet",
+            "08.4004",
+            "09.Sdr",
+            "10.Nano"
+        ]
+    },
+    "YD7KVL": {
         "total_eventos": 6,
         "eventos": [
             "04.Fm",
@@ -1140,6 +1334,90 @@
             "07.Mosfet",
             "08.4004",
             "09.Sdr"
+        ]
+    },
+    "HK3JAT": {
+        "total_eventos": 3,
+        "eventos": [
+            "04.Fm",
+            "05.Bipolar",
+            "06.Micro"
+        ]
+    },
+    "OA4DOS": {
+        "total_eventos": 6,
+        "eventos": [
+            "04.Fm",
+            "05.Bipolar",
+            "06.Micro",
+            "07.Mosfet",
+            "09.Sdr",
+            "10.Nano"
+        ]
+    },
+    "KG4TRV": {
+        "total_eventos": 7,
+        "eventos": [
+            "04.Fm",
+            "05.Bipolar",
+            "06.Micro",
+            "07.Mosfet",
+            "08.4004",
+            "09.Sdr",
+            "10.Nano"
+        ]
+    },
+    "XE1LAB": {
+        "total_eventos": 6,
+        "eventos": [
+            "04.Fm",
+            "05.Bipolar",
+            "06.Micro",
+            "07.Mosfet",
+            "08.4004",
+            "09.Sdr"
+        ]
+    },
+    "XE1JMB": {
+        "total_eventos": 7,
+        "eventos": [
+            "04.Fm",
+            "05.Bipolar",
+            "06.Micro",
+            "07.Mosfet",
+            "08.4004",
+            "09.Sdr",
+            "10.Nano"
+        ]
+    },
+    "HQ2CAG": {
+        "total_eventos": 7,
+        "eventos": [
+            "04.Fm",
+            "05.Bipolar",
+            "06.Micro",
+            "07.Mosfet",
+            "08.4004",
+            "09.Sdr",
+            "10.Nano"
+        ]
+    },
+    "YC1SNI": {
+        "total_eventos": 5,
+        "eventos": [
+            "04.Fm",
+            "05.Bipolar",
+            "06.Micro",
+            "08.4004",
+            "09.Sdr"
+        ]
+    },
+    "OA4EGY": {
+        "total_eventos": 3,
+        "eventos": [
+            "04.Fm",
+            "05.Bipolar",
+            "07.Mosfet"
         ]
     },
     "HC1M": {
@@ -1159,95 +1437,22 @@
             "08.4004"
         ]
     },
-    "XE1JMB": {
-        "total_eventos": 6,
+    "YD6BMN": {
+        "total_eventos": 1,
+        "eventos": [
+            "04.Fm"
+        ]
+    },
+    "OA4DKS": {
+        "total_eventos": 7,
         "eventos": [
             "04.Fm",
             "05.Bipolar",
             "06.Micro",
             "07.Mosfet",
             "08.4004",
-            "09.Sdr"
-        ]
-    },
-    "YC1SNI": {
-        "total_eventos": 5,
-        "eventos": [
-            "04.Fm",
-            "05.Bipolar",
-            "06.Micro",
-            "08.4004",
-            "09.Sdr"
-        ]
-    },
-    "EB4EWI": {
-        "total_eventos": 3,
-        "eventos": [
-            "04.Fm",
-            "05.Bipolar",
-            "06.Micro"
-        ]
-    },
-    "HQ2CAG": {
-        "total_eventos": 6,
-        "eventos": [
-            "04.Fm",
-            "05.Bipolar",
-            "06.Micro",
-            "07.Mosfet",
-            "08.4004",
-            "09.Sdr"
-        ]
-    },
-    "YC6AEE": {
-        "total_eventos": 1,
-        "eventos": [
-            "04.Fm"
-        ]
-    },
-    "XE2JJC": {
-        "total_eventos": 3,
-        "eventos": [
-            "04.Fm",
-            "05.Bipolar",
-            "06.Micro"
-        ]
-    },
-    "DA2SE": {
-        "total_eventos": 1,
-        "eventos": [
-            "04.Fm"
-        ]
-    },
-    "YD7KVL": {
-        "total_eventos": 6,
-        "eventos": [
-            "04.Fm",
-            "05.Bipolar",
-            "06.Micro",
-            "07.Mosfet",
-            "08.4004",
-            "09.Sdr"
-        ]
-    },
-    "YD6ASC": {
-        "total_eventos": 1,
-        "eventos": [
-            "04.Fm"
-        ]
-    },
-    "YY3CCL": {
-        "total_eventos": 2,
-        "eventos": [
-            "04.Fm",
-            "05.Bipolar"
-        ]
-    },
-    "LU8HRC": {
-        "total_eventos": 2,
-        "eventos": [
-            "04.Fm",
-            "08.4004"
+            "09.Sdr",
+            "10.Nano"
         ]
     },
     "YD6ANI": {
@@ -1256,162 +1461,26 @@
             "04.Fm"
         ]
     },
-    "HK3JAT": {
-        "total_eventos": 3,
-        "eventos": [
-            "04.Fm",
-            "05.Bipolar",
-            "06.Micro"
-        ]
-    },
-    "OA4DKS": {
+    "YD6AWR": {
         "total_eventos": 6,
         "eventos": [
-            "04.Fm",
             "05.Bipolar",
             "06.Micro",
             "07.Mosfet",
             "08.4004",
-            "09.Sdr"
-        ]
-    },
-    "YB2XLM": {
-        "total_eventos": 1,
-        "eventos": [
-            "04.Fm"
-        ]
-    },
-    "YY6RTJ": {
-        "total_eventos": 2,
-        "eventos": [
-            "04.Fm",
-            "08.4004"
-        ]
-    },
-    "OA4EGY": {
-        "total_eventos": 3,
-        "eventos": [
-            "04.Fm",
-            "05.Bipolar",
-            "07.Mosfet"
-        ]
-    },
-    "YD6BMN": {
-        "total_eventos": 1,
-        "eventos": [
-            "04.Fm"
-        ]
-    },
-    "HC2LL": {
-        "total_eventos": 1,
-        "eventos": [
-            "04.Fm"
-        ]
-    },
-    "HR2LED": {
-        "total_eventos": 6,
-        "eventos": [
-            "04.Fm",
-            "05.Bipolar",
-            "06.Micro",
-            "07.Mosfet",
-            "08.4004",
-            "09.Sdr"
-        ]
-    },
-    "YN1ZJK": {
-        "total_eventos": 6,
-        "eventos": [
-            "04.Fm",
-            "05.Bipolar",
-            "06.Micro",
-            "07.Mosfet",
-            "08.4004",
-            "09.Sdr"
-        ]
-    },
-    "EA1FIR": {
-        "total_eventos": 5,
-        "eventos": [
-            "04.Fm",
-            "06.Micro",
-            "07.Mosfet",
-            "08.4004",
-            "09.Sdr"
-        ]
-    },
-    "YD6BUP": {
-        "total_eventos": 2,
-        "eventos": [
-            "04.Fm",
-            "05.Bipolar"
-        ]
-    },
-    "CE7SOX": {
-        "total_eventos": 6,
-        "eventos": [
-            "04.Fm",
-            "05.Bipolar",
-            "06.Micro",
-            "07.Mosfet",
-            "08.4004",
-            "09.Sdr"
-        ]
-    },
-    "CA3EQX": {
-        "total_eventos": 5,
-        "eventos": [
-            "04.Fm",
-            "05.Bipolar",
-            "06.Micro",
-            "07.Mosfet",
-            "09.Sdr"
-        ]
-    },
-    "YD6AAE": {
-        "total_eventos": 2,
-        "eventos": [
-            "04.Fm",
-            "06.Micro"
-        ]
-    },
-    "XE1LAB": {
-        "total_eventos": 6,
-        "eventos": [
-            "04.Fm",
-            "05.Bipolar",
-            "06.Micro",
-            "07.Mosfet",
-            "08.4004",
-            "09.Sdr"
-        ]
-    },
-    "OA4EAN": {
-        "total_eventos": 1,
-        "eventos": [
-            "04.Fm"
-        ]
-    },
-    "YY4OPM": {
-        "total_eventos": 1,
-        "eventos": [
-            "05.Bipolar"
+            "09.Sdr",
+            "10.Nano"
         ]
     },
     "LU4HEP": {
-        "total_eventos": 5,
+        "total_eventos": 6,
         "eventos": [
             "05.Bipolar",
             "06.Micro",
             "07.Mosfet",
             "08.4004",
-            "09.Sdr"
-        ]
-    },
-    "YD2UMD": {
-        "total_eventos": 1,
-        "eventos": [
-            "05.Bipolar"
+            "09.Sdr",
+            "10.Nano"
         ]
     },
     "HC6AC": {
@@ -1420,40 +1489,10 @@
             "05.Bipolar"
         ]
     },
-    "YY4BAJ": {
-        "total_eventos": 5,
-        "eventos": [
-            "05.Bipolar",
-            "06.Micro",
-            "07.Mosfet",
-            "08.4004",
-            "09.Sdr"
-        ]
-    },
-    "YD5HBH": {
+    "YD2UMD": {
         "total_eventos": 1,
         "eventos": [
             "05.Bipolar"
-        ]
-    },
-    "CE8TDO": {
-        "total_eventos": 5,
-        "eventos": [
-            "05.Bipolar",
-            "06.Micro",
-            "07.Mosfet",
-            "08.4004",
-            "09.Sdr"
-        ]
-    },
-    "YD6AWR": {
-        "total_eventos": 5,
-        "eventos": [
-            "05.Bipolar",
-            "06.Micro",
-            "07.Mosfet",
-            "08.4004",
-            "09.Sdr"
         ]
     },
     "YC3CCG": {
@@ -1464,14 +1503,32 @@
             "08.4004"
         ]
     },
-    "OA4DFM": {
-        "total_eventos": 5,
+    "YD5HBH": {
+        "total_eventos": 1,
+        "eventos": [
+            "05.Bipolar"
+        ]
+    },
+    "YY4BAJ": {
+        "total_eventos": 6,
         "eventos": [
             "05.Bipolar",
             "06.Micro",
             "07.Mosfet",
             "08.4004",
-            "09.Sdr"
+            "09.Sdr",
+            "10.Nano"
+        ]
+    },
+    "OA4DFM": {
+        "total_eventos": 6,
+        "eventos": [
+            "05.Bipolar",
+            "06.Micro",
+            "07.Mosfet",
+            "08.4004",
+            "09.Sdr",
+            "10.Nano"
         ]
     },
     "EA8CPU": {
@@ -1480,19 +1537,21 @@
             "05.Bipolar"
         ]
     },
-    "LU6MDG": {
-        "total_eventos": 4,
+    "CE8TDO": {
+        "total_eventos": 6,
         "eventos": [
+            "05.Bipolar",
             "06.Micro",
             "07.Mosfet",
             "08.4004",
-            "09.Sdr"
+            "09.Sdr",
+            "10.Nano"
         ]
     },
-    "EA2RE": {
+    "YY4OPM": {
         "total_eventos": 1,
         "eventos": [
-            "06.Micro"
+            "05.Bipolar"
         ]
     },
     "DW3MWA": {
@@ -1503,10 +1562,14 @@
             "08.4004"
         ]
     },
-    "LU1JLO": {
-        "total_eventos": 1,
+    "CT1FOQ": {
+        "total_eventos": 5,
         "eventos": [
-            "06.Micro"
+            "06.Micro",
+            "07.Mosfet",
+            "08.4004",
+            "09.Sdr",
+            "10.Nano"
         ]
     },
     "YG1RBS": {
@@ -1514,6 +1577,16 @@
         "eventos": [
             "06.Micro",
             "09.Sdr"
+        ]
+    },
+    "LU6MDG": {
+        "total_eventos": 5,
+        "eventos": [
+            "06.Micro",
+            "07.Mosfet",
+            "08.4004",
+            "09.Sdr",
+            "10.Nano"
         ]
     },
     "HJ5RTD": {
@@ -1524,17 +1597,12 @@
         ]
     },
     "HK4THN": {
-        "total_eventos": 3,
+        "total_eventos": 4,
         "eventos": [
             "06.Micro",
             "07.Mosfet",
-            "09.Sdr"
-        ]
-    },
-    "OA4DFD": {
-        "total_eventos": 1,
-        "eventos": [
-            "06.Micro"
+            "09.Sdr",
+            "10.Nano"
         ]
     },
     "EC1ABW": {
@@ -1545,38 +1613,41 @@
             "08.4004"
         ]
     },
-    "CT1FOQ": {
-        "total_eventos": 4,
+    "EA2RE": {
+        "total_eventos": 1,
         "eventos": [
-            "06.Micro",
-            "07.Mosfet",
-            "08.4004",
-            "09.Sdr"
+            "06.Micro"
         ]
     },
-    "XE3MHM": {
+    "LU1JLO": {
+        "total_eventos": 1,
+        "eventos": [
+            "06.Micro"
+        ]
+    },
+    "OA4DFD": {
+        "total_eventos": 1,
+        "eventos": [
+            "06.Micro"
+        ]
+    },
+    "EA5ELL": {
         "total_eventos": 2,
         "eventos": [
             "07.Mosfet",
-            "09.Sdr"
+            "08.4004"
         ]
     },
     "YF3CJU": {
-        "total_eventos": 3,
+        "total_eventos": 4,
         "eventos": [
             "07.Mosfet",
             "08.4004",
-            "09.Sdr"
+            "09.Sdr",
+            "10.Nano"
         ]
     },
-    "LU2DHU": {
-        "total_eventos": 2,
-        "eventos": [
-            "07.Mosfet",
-            "09.Sdr"
-        ]
-    },
-    "EA3HCR": {
+    "XE2ALF": {
         "total_eventos": 1,
         "eventos": [
             "07.Mosfet"
@@ -1588,51 +1659,48 @@
             "07.Mosfet"
         ]
     },
+    "DO9CDS": {
+        "total_eventos": 3,
+        "eventos": [
+            "07.Mosfet",
+            "08.4004",
+            "10.Nano"
+        ]
+    },
+    "LU2DHU": {
+        "total_eventos": 3,
+        "eventos": [
+            "07.Mosfet",
+            "09.Sdr",
+            "10.Nano"
+        ]
+    },
+    "XE3MHM": {
+        "total_eventos": 2,
+        "eventos": [
+            "07.Mosfet",
+            "09.Sdr"
+        ]
+    },
     "EA1RCD": {
         "total_eventos": 1,
         "eventos": [
             "07.Mosfet"
         ]
     },
-    "CS7CHQ": {
-        "total_eventos": 3,
-        "eventos": [
-            "07.Mosfet",
-            "08.4004",
-            "09.Sdr"
-        ]
-    },
-    "DO9CDS": {
-        "total_eventos": 2,
-        "eventos": [
-            "07.Mosfet",
-            "08.4004"
-        ]
-    },
-    "EA5ELL": {
-        "total_eventos": 2,
-        "eventos": [
-            "07.Mosfet",
-            "08.4004"
-        ]
-    },
-    "XE2ALF": {
+    "EA3HCR": {
         "total_eventos": 1,
         "eventos": [
             "07.Mosfet"
         ]
     },
-    "YE3FZR": {
-        "total_eventos": 2,
+    "CS7CHQ": {
+        "total_eventos": 4,
         "eventos": [
+            "07.Mosfet",
             "08.4004",
-            "09.Sdr"
-        ]
-    },
-    "LU1QAO": {
-        "total_eventos": 1,
-        "eventos": [
-            "08.4004"
+            "09.Sdr",
+            "10.Nano"
         ]
     },
     "YC2VTU": {
@@ -1641,7 +1709,13 @@
             "08.4004"
         ]
     },
-    "YB2UZM": {
+    "LW6DCL": {
+        "total_eventos": 1,
+        "eventos": [
+            "08.4004"
+        ]
+    },
+    "LU8HEG": {
         "total_eventos": 1,
         "eventos": [
             "08.4004"
@@ -1654,43 +1728,33 @@
             "09.Sdr"
         ]
     },
-    "LU8HEG": {
+    "YB2UZM": {
         "total_eventos": 1,
         "eventos": [
             "08.4004"
         ]
     },
-    "LW6DCL": {
-        "total_eventos": 1,
+    "YE3FZR": {
+        "total_eventos": 2,
         "eventos": [
-            "08.4004"
-        ]
-    },
-    "DL4DP": {
-        "total_eventos": 1,
-        "eventos": [
+            "08.4004",
             "09.Sdr"
         ]
     },
-    "DK7JP": {
+    "YD1AFF": {
         "total_eventos": 1,
         "eventos": [
             "09.Sdr"
         ]
     },
     "YB2VKT": {
-        "total_eventos": 1,
+        "total_eventos": 2,
         "eventos": [
-            "09.Sdr"
+            "09.Sdr",
+            "10.Nano"
         ]
     },
-    "LU9HRM": {
-        "total_eventos": 1,
-        "eventos": [
-            "09.Sdr"
-        ]
-    },
-    "EA4HQQ": {
+    "DL4DP": {
         "total_eventos": 1,
         "eventos": [
             "09.Sdr"
@@ -1702,7 +1766,39 @@
             "09.Sdr"
         ]
     },
+    "YB3BRB": {
+        "total_eventos": 1,
+        "eventos": [
+            "09.Sdr"
+        ]
+    },
     "YD0ACD": {
+        "total_eventos": 1,
+        "eventos": [
+            "09.Sdr"
+        ]
+    },
+    "LU9HRM": {
+        "total_eventos": 1,
+        "eventos": [
+            "09.Sdr"
+        ]
+    },
+    "LU1QEG": {
+        "total_eventos": 2,
+        "eventos": [
+            "09.Sdr",
+            "10.Nano"
+        ]
+    },
+    "EA4HQQ": {
+        "total_eventos": 2,
+        "eventos": [
+            "09.Sdr",
+            "10.Nano"
+        ]
+    },
+    "DK7JP": {
         "total_eventos": 1,
         "eventos": [
             "09.Sdr"
@@ -1714,22 +1810,64 @@
             "09.Sdr"
         ]
     },
-    "YB3BRB": {
+    "PY5DV": {
         "total_eventos": 1,
         "eventos": [
-            "09.Sdr"
+            "10.Nano"
         ]
     },
-    "YD1AFF": {
+    "EA2XG": {
         "total_eventos": 1,
         "eventos": [
-            "09.Sdr"
+            "10.Nano"
         ]
     },
-    "LU1QEG": {
+    "EA7DNE": {
         "total_eventos": 1,
         "eventos": [
-            "09.Sdr"
+            "10.Nano"
+        ]
+    },
+    "HK3MAO": {
+        "total_eventos": 1,
+        "eventos": [
+            "10.Nano"
+        ]
+    },
+    "YD3ADI": {
+        "total_eventos": 1,
+        "eventos": [
+            "10.Nano"
+        ]
+    },
+    "OA4EAG": {
+        "total_eventos": 1,
+        "eventos": [
+            "10.Nano"
+        ]
+    },
+    "YF1RBS": {
+        "total_eventos": 1,
+        "eventos": [
+            "10.Nano"
+        ]
+    },
+    "WP4TUN": {
+        "total_eventos": 1,
+        "eventos": [
+            "10.Nano"
+        ]
+    },
+    "LU2EKN": {
+        "total_eventos": 1,
+        "eventos": [
+            "10.Nano"
+        ]
+    },
+    "BI2QHS": {
+        "total_eventos": 1,
+        "eventos": [
+            "10.Nano"
         ]
     }
 }
