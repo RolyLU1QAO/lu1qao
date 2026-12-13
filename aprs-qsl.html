@@ -10,6 +10,9 @@
 		<link rel="stylesheet" href="assets/css/mi-estilo.css" />
 		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
 		<style>
+			html {
+				scroll-behavior: smooth;
+			}
 			.aprs-keyword {
 				background-color: rgba(40, 167, 69, 0.2);
 				color: #28a745 !important;
@@ -19,6 +22,68 @@
 				font-weight: bold;
 				font-size: 0.95em;
 			}
+
+			/* --- MENÚ INTERNO DE SECCIONES --- */
+			#menu-secciones-aprs {
+				margin-bottom: 2rem;
+				padding: 1rem 1.25rem;
+				border: 1px solid rgba(255, 255, 255, 0.14);
+				border-radius: 6px;
+				background: rgba(255, 255, 255, 0.03);
+				scroll-margin-top: 85px;
+			}
+			.menu-secciones-titulo {
+				display: block;
+				font-size: 0.8rem;
+				letter-spacing: 0.12em;
+				text-transform: uppercase;
+				color: #f0e68c;
+				margin-bottom: 0.75rem;
+				font-weight: 600;
+			}
+			.menu-secciones-lista {
+				display: flex;
+				flex-wrap: wrap;
+				gap: 0.5rem;
+				list-style: none;
+				padding-left: 0;
+				margin: 0;
+			}
+			.menu-secciones-lista a {
+				display: inline-block;
+				padding: 0.45rem 0.8rem;
+				border-radius: 4px;
+				background-color: #2e333b;
+				border: 1px solid #4d5562;
+				color: #eceff4 !important;
+				font-size: 0.85rem;
+				text-decoration: none;
+				border-bottom: 1px solid #4d5562 !important;
+				transition: background-color 0.2s ease, border-color 0.2s ease;
+			}
+			.menu-secciones-lista a:hover {
+				background-color: #3f4652;
+				border-color: #00bcd4 !important;
+				color: #ffffff !important;
+			}
+			[data-ancla-seccion] {
+				scroll-margin-top: 85px;
+			}
+			.volver-menu-wrap {
+				margin-top: 1rem;
+				text-align: right;
+			}
+			.volver-menu-link {
+				display: inline-block;
+				font-size: 0.82rem;
+				color: #9aa5b4 !important;
+				border-bottom: none !important;
+				text-decoration: none;
+			}
+			.volver-menu-link:hover {
+				color: #00bcd4 !important;
+			}
+
 			/* --- ESTILOS REFINADOS PARA EL DESAFÍO --- */
 			#desafio-qsl {
 				font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
@@ -109,9 +174,23 @@
 						<h2>Eventos de LU1QAO</h2>
 					</header>
 					<p><center>Espacio dedicado a eventos especiales y activaciones aprs y la gestión tradicional de tarjetas QSL.</center></p>
+
+					<!-- MENÚ INTERNO DE SECCIONES -->
+					<nav id="menu-secciones-aprs" aria-label="Ir a sección">
+						<span class="menu-secciones-titulo">Ir directamente a:</span>
+						<ul class="menu-secciones-lista">
+							<li><a href="#evento-actual">1. Evento Activo / Actual</a></li>
+							<li><a href="#bases-condiciones">2. Bases y Condiciones</a></li>
+							<li><a href="#cronograma-desafio">3. Cronograma del Desafío</a></li>
+							<li><a href="#tabla-posiciones">4. Tabla de Posiciones</a></li>
+							<li><a href="#paises-participantes">5. Países Participantes</a></li>
+							<li><a href="#consulta-descarga">6. Consulta y Descarga</a></li>
+						</ul>
+					</nav>
 				</section>
 
-				<section class="post">
+				<!-- 1. EVENTO ACTIVO / ACTUAL -->
+				<section class="post" id="evento-actual" data-ancla-seccion>
 					<header>
 						<span class="date">Evento Activo / Actual</span>
 						<h2>Hitos de la Electrónica: Nanotecnología - NanoChip (2000).</h2>
@@ -141,6 +220,7 @@
 					<ul class="actions">
 						<li><a href="mailto:lu1qao@gmail.com" class="button small">Solicitar QSL / Consultas</a></li>
 					</ul>
+					<div class="volver-menu-wrap"><a href="#menu-secciones-aprs" class="volver-menu-link">↑ Volver al menú</a></div>
 				</section>
 
 				<section class="post">
@@ -167,80 +247,95 @@
 					
 					<hr style="margin: 2rem 0; border: 0; border-top: 1px solid rgba(255,255,255,0.1);" />
 
-					<h3>📋 Bases y Condiciones</h3>
-					<ul>
-						<li><strong>¿Cómo participar?</strong> Es automático. Solo debes enviar tu trama APRS con la palabra clave del evento al operador LU1QAO-3. El sistema registra tu QSO (un solo contacto válido por evento) y te acumula los puntos sin que tengas que hacer ningún trámite.</li>
-						<li><strong>¿Qué se necesita?</strong> Completar las activaciones exclusivas del ciclo. ¡No te pierdas ninguna fecha para llegar a la meta y alzar los laureles!</li>
-						<li><strong>Premios:</strong> Certificado de  Oro: 10 qsl's - Certificado de Plata: 9 qsl's - Certificado de Bronce: 8 qsl's.</li>
-						<li><strong>Entrega de Certificados</strong> Los Certificados serán entregados vía mensaje APRS al SD+SSID registrado una vez finalizado el evento. También puedes buscar tu Certificado a través tu callsign al final de esta web.</li>
-					</ul>
+					<!-- 2. BASES Y CONDICIONES -->
+					<div id="bases-condiciones" data-ancla-seccion>
+						<h3>📋 Bases y Condiciones</h3>
+						<ul>
+							<li><strong>¿Cómo participar?</strong> Es automático. Solo debes enviar tu trama APRS con la palabra clave del evento al operador LU1QAO-3. El sistema registra tu QSO (un solo contacto válido por evento) y te acumula los puntos sin que tengas que hacer ningún trámite.</li>
+							<li><strong>¿Qué se necesita?</strong> Completar las activaciones exclusivas del ciclo. ¡No te pierdas ninguna fecha para llegar a la meta y alzar los laureles!</li>
+							<li><strong>Premios:</strong> Certificado de  Oro: 10 qsl's - Certificado de Plata: 9 qsl's - Certificado de Bronce: 8 qsl's.</li>
+							<li><strong>Entrega de Certificados</strong> Los Certificados serán entregados vía mensaje APRS al SD+SSID registrado una vez finalizado el evento.</li>
+						</ul>
+						<div class="volver-menu-wrap"><a href="#menu-secciones-aprs" class="volver-menu-link">↑ Volver al menú</a></div>
+					</div>
 					
 					<hr style="margin: 2rem 0; border: 0; border-top: 1px solid rgba(255,255,255,0.1);" />
 
-					<h3>📅 Cronograma de las 10 Fechas del Desafío</h3>
-					<div class="table-wrapper">
-						<table id="tabla-cronograma">
-							<thead>
-								<tr>
-									<th>Fecha</th>
-									<th>Evento / Temática</th>
-									<th>Estado</th>
-								</tr>
-							</thead>
-							<tbody>
-								<tr><td>09/10/2026</td><td>1º Válvula de Fleming (1904)</td><td>FINALIZADO</td></tr>
-								<tr><td>16/10/2026</td><td>2º Audión de Lee de Forest (1906)</td><td>FINALIZADO</td></tr>
-								<tr><td>23/10/2026</td><td>3º Receptor Superheterodino de Armstrong (1918)</td><td>FINALIZADO</td></tr>
-								<tr><td>30/10/2026</td><td>4º Modulación de Frecuencia de Armstrong (1933)</td><td>FINALIZADO</td></tr>
-								<tr><td>06/11/2026</td><td>5º Transistor Bipolar de Laboratorios Bell (1947)</td><td>FINALIZADO</td></td></tr>
-								<tr><td>13/11/2026</td><td>6º Circuito Integrado de Kilby y Noyce (1958/9)</td><td>FINALIZADO</td></tr>
-								<tr><td>20/11/2026</td><td>7º Transistor MOSFET de Atalla y Kahng (1959)</td><td>FINALIZADO</td></tr>
-								<tr><td>27/11/2026</td><td>8º Microprocesador Intel 4004 de Faggin, Hoff y Mazor (1971)</td><td>FINALIZADO</td></tr>
-								<tr><td>04/12/2026</td><td>9º Radio Definida por Software de Joseph Mitola III (1990)</td><td>FINALIZADO</td></tr>
-								<tr><td>11/12/2026</td><td>10º Nanochip de Ibm, Asml, Caltech y UCLA (2000)</td><td>FINALIZADO</td></tr>
-							</tbody>
-						</table>
+					<!-- 3. CRONOGRAMA DEL DESAFÍO -->
+					<div id="cronograma-desafio" data-ancla-seccion>
+						<h3>📅 Cronograma de las 10 Fechas del Desafío</h3>
+						<div class="table-wrapper">
+							<table id="tabla-cronograma">
+								<thead>
+									<tr>
+										<th>Fecha</th>
+										<th>Evento / Temática</th>
+										<th>Estado</th>
+									</tr>
+								</thead>
+								<tbody>
+									<tr><td>09/10/2026</td><td>1º Válvula de Fleming (1904)</td><td>FINALIZADO</td></tr>
+									<tr><td>16/10/2026</td><td>2º Audión de Lee de Forest (1906)</td><td>FINALIZADO</td></tr>
+									<tr><td>23/10/2026</td><td>3º Receptor Superheterodino de Armstrong (1918)</td><td>FINALIZADO</td></tr>
+									<tr><td>30/10/2026</td><td>4º Modulación de Frecuencia de Armstrong (1933)</td><td>FINALIZADO</td></tr>
+									<tr><td>06/11/2026</td><td>5º Transistor Bipolar de Laboratorios Bell (1947)</td><td>FINALIZADO</td></td></tr>
+									<tr><td>13/11/2026</td><td>6º Circuito Integrado de Kilby y Noyce (1958/9)</td><td>FINALIZADO</td></tr>
+									<tr><td>20/11/2026</td><td>7º Transistor MOSFET de Atalla y Kahng (1959)</td><td>FINALIZADO</td></tr>
+									<tr><td>27/11/2026</td><td>8º Microprocesador Intel 4004 de Faggin, Hoff y Mazor (1971)</td><td>FINALIZADO</td></tr>
+									<tr><td>04/12/2026</td><td>9º Radio Definida por Software de Joseph Mitola III (1990)</td><td>FINALIZADO</td></tr>
+									<tr><td>11/12/2026</td><td>10º Nanochip de Ibm, Asml, Caltech y UCLA (2000)</td><td>FINALIZADO</td></tr>
+								</tbody>
+							</table>
+						</div>
+						<div class="volver-menu-wrap"><a href="#menu-secciones-aprs" class="volver-menu-link">↑ Volver al menú</a></div>
 					</div>
 
 					<hr style="margin: 2rem 0; border: 0; border-top: 1px solid rgba(255,255,255,0.1);" />
 
-					<h3>Tabla de Posiciones y Evolución (APRS)</h3>
-					<p>Seguí el desempeño de todos los colegas en tiempo real. El orden se calcula por cantidad de eventos acumulados (de mayor a menor) y se muestran alfabéticamente por indicativo.</p>
-					
-					<div class="table-wrapper">
-						<table id="tabla-ranking-general">
-							<thead>
-								<tr>
-									<th style="text-align: center;">Pos.</th>
-									<th>Indicativo</th>
-									<th style="text-align: center;">Eventos / 10</th>
-									<th>Eventos Completados</th>
-								</tr>
-							</thead>
-							<tbody id="cuerpo-tabla-ranking">
-								<tr>
-									<td colspan="4" style="text-align: center; color: #aaa;">Cargando posiciones o esperando primer archivo de datos...</td>
-								</tr>
-							</tbody>
-						</table>
+					<!-- 4. TABLA DE POSICIONES -->
+					<div id="tabla-posiciones" data-ancla-seccion>
+						<h3>Tabla de Posiciones y Evolución (APRS)</h3>
+						<p>Seguí el desempeño de todos los colegas en tiempo real. El orden se calcula por cantidad de eventos acumulados (de mayor a menor) y se muestran alfabéticamente por indicativo.</p>
+						
+						<div class="table-wrapper">
+							<table id="tabla-ranking-general">
+								<thead>
+									<tr>
+										<th style="text-align: center;">Pos.</th>
+										<th>Indicativo</th>
+										<th style="text-align: center;">Eventos / 10</th>
+										<th>Eventos Completados</th>
+									</tr>
+								</thead>
+								<tbody id="cuerpo-tabla-ranking">
+									<tr>
+										<td colspan="4" style="text-align: center; color: #aaa;">Cargando posiciones o esperando primer archivo de datos...</td>
+									</tr>
+								</tbody>
+							</table>
+						</div>
+						<div class="volver-menu-wrap"><a href="#menu-secciones-aprs" class="volver-menu-link">↑ Volver al menú</a></div>
 					</div>
 
 					<hr style="margin: 2rem 0; border: 0; border-top: 1px solid rgba(255,255,255,0.1);" />
 
-					<!-- SECCIÓN DE PAÍSES: GRÁFICO DE BARRAS HORIZONTALES -->
-					<h3>Países Participantes</h3>
-					<p>Distribución de entidades DXCC detectadas a través de los reportes APRS de las estaciones.</p>
-					
-					<div id="chart-paises" style="display: flex; flex-direction: column; gap: 0.6rem; margin-top: 1.5rem; margin-bottom: 1.5rem;">
-						<div style="text-align: center; color: #aaa;">Cargando gráfico de países...</div>
+					<!-- 5. PAÍSES PARTICIPANTES -->
+					<div id="paises-participantes" data-ancla-seccion>
+						<h3>Países Participantes</h3>
+						<p>Distribución de entidades DXCC detectadas a través de los reportes APRS de las estaciones.</p>
+						
+						<div id="chart-paises" style="display: flex; flex-direction: column; gap: 0.6rem; margin-top: 1.5rem; margin-bottom: 1.5rem;">
+							<div style="text-align: center; color: #aaa;">Cargando gráfico de países...</div>
+						</div>
+						<div class="volver-menu-wrap"><a href="#menu-secciones-aprs" class="volver-menu-link">↑ Volver al menú</a></div>
 					</div>
 					<!-- FIN SECCIÓN -->
 
 				</section>
 				<!-- FIN SECCIÓN -->
 
-				<!-- SECCIÓN: BUSCADOR DE CERTIFICADOS EN R2 -->
-				<section class="post" id="buscador-certificados">
+				<!-- 6. CONSULTA Y DESCARGA -->
+				<section class="post" id="consulta-descarga" data-ancla-seccion>
 					<header>
 						<span class="date">Consulta y Descarga</span>
 						<h2>Buscar Certificado por CallSign</h2>
@@ -277,6 +372,7 @@
 							<li><a id="btn-abrir-cert" href="" target="_blank" rel="noopener" class="button primary">Abrir Link Directo</a></li>
 						</ul>
 					</div>
+					<div class="volver-menu-wrap"><a href="#menu-secciones-aprs" class="volver-menu-link">↑ Volver al menú</a></div>
 				</section>
 
 			</div>
