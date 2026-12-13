@@ -57,19 +57,28 @@
 				font-weight: 300;
 			}
 
-			/* --- BOTONES DE BÚSQUEDA Y DESCARGA DE CERTIFICADOS --- */
-			#btn-buscar-cert,
-			#btn-descargar-cert {
+			/* --- BOTÓN DE BÚSQUEDA DE CERTIFICADOS --- */
+			#btn-buscar-cert {
 				background-color: #3a3f47 !important;
 				color: #ffffff !important;
 				border: 1px solid #5c6470 !important;
 				box-shadow: none !important;
 			}
-			#btn-buscar-cert:hover,
-			#btn-descargar-cert:hover {
+			#btn-buscar-cert:hover {
 				background-color: #4b525d !important;
 				color: #ffffff !important;
 				border-color: #768090 !important;
+			}
+
+			/* --- MUESTRA COMPACTA DEL CERTIFICADO --- */
+			#img-certificado-r2 {
+				display: block;
+				max-width: 460px;
+				width: 100%;
+				height: auto;
+				margin: 0 auto;
+				border-radius: 6px;
+				border: 1px solid rgba(255, 255, 255, 0.18);
 			}
 		</style>
 	</head>
@@ -234,7 +243,7 @@
 						<span class="date">Consulta y Descarga</span>
 						<h2>Buscar Certificado por CallSign</h2>
 					</header>
-					<p>Ingresá tu señal distintiva para consultar tu participación en el desafío y, si obtuviste certificado (8 o más eventos), visualizarlo y descargarlo directamente.</p>
+					<p>Ingresá tu señal distintiva para consultar tu participación en el desafío y, si obtuviste certificado (8 o más eventos), ver una vista previa y abrirlo en tamaño completo para guardarlo.</p>
 
 					<div class="row gtr-uniform" style="align-items: center;">
 						<div class="col-8 col-12-small">
@@ -257,14 +266,13 @@
 						<p id="detalle-eventos-cert" style="margin-bottom: 0; font-size: 0.92rem; color: #dcdcdc;"></p>
 					</div>
 
-					<div id="contenedor-resultado-cert" style="display: none; margin-top: 1.25rem; padding: 1rem; border: 1px solid rgba(255,255,255,0.15); border-radius: 6px; background: rgba(255,255,255,0.03);">
+					<div id="contenedor-resultado-cert" style="display: none; margin-top: 1.25rem; padding: 1rem; border: 1px solid rgba(255,255,255,0.15); border-radius: 6px; background: rgba(255,255,255,0.03); text-align: center;">
 						<p id="detalle-nivel-cert" style="margin-bottom: 1rem; font-weight: bold; color: #f0e68c;"></p>
-						<span class="image fit" style="max-width: 720px; margin: 0 auto 1rem auto;">
-							<img id="img-certificado-r2" src="" alt="Certificado del colega" />
-						</span>
-						<ul class="actions" style="justify-content: center; flex-wrap: wrap;">
-							<li><a id="btn-descargar-cert" href="" download class="button primary">Descargar Certificado</a></li>
-							<li><a id="btn-abrir-cert" href="" target="_blank" rel="noopener" class="button">Abrir Link Directo</a></li>
+						<div style="margin-bottom: 1.15rem;">
+							<img id="img-certificado-r2" src="" alt="Muestra del certificado del colega" />
+						</div>
+						<ul class="actions" style="justify-content: center; margin-bottom: 0;">
+							<li><a id="btn-abrir-cert" href="" target="_blank" rel="noopener" class="button primary">Abrir Link Directo</a></li>
 						</ul>
 					</div>
 				</section>
@@ -462,32 +470,6 @@
 				});
 			}
 
-			async function descargarCertificadoDirecto(url, nombreArchivo, estadoEl) {
-				if (!url) return;
-				const textoPrevio = estadoEl ? estadoEl.textContent : "";
-				try {
-					if (estadoEl) estadoEl.textContent = `Iniciando descarga de ${nombreArchivo}...`;
-					const resp = await fetch(url, { mode: "cors" });
-					if (!resp.ok) throw new Error("Respuesta no OK al descargar");
-					const blob = await resp.blob();
-					const blobUrl = URL.createObjectURL(blob);
-
-					const tempLink = document.createElement("a");
-					tempLink.href = blobUrl;
-					tempLink.download = nombreArchivo || "certificado.jpg";
-					document.body.appendChild(tempLink);
-					tempLink.click();
-					document.body.removeChild(tempLink);
-
-					setTimeout(() => URL.revokeObjectURL(blobUrl), 2000);
-					if (estadoEl) estadoEl.textContent = textoPrevio || `Descarga iniciada para ${nombreArchivo}.`;
-				} catch (err) {
-					console.warn("Descarga directa vía blob no disponible, abriendo enlace:", err);
-					if (estadoEl) estadoEl.textContent = textoPrevio;
-					window.open(url, "_blank", "noopener");
-				}
-			}
-
 			async function buscarCertificadoColega() {
 				const input = document.getElementById("input-callsign-cert");
 				const estado = document.getElementById("estado-busqueda-cert");
@@ -497,7 +479,6 @@
 				const cajaRes = document.getElementById("contenedor-resultado-cert");
 				const detalleNivel = document.getElementById("detalle-nivel-cert");
 				const imgEl = document.getElementById("img-certificado-r2");
-				const btnDescargar = document.getElementById("btn-descargar-cert");
 				const btnAbrir = document.getElementById("btn-abrir-cert");
 
 				if (!input || !estado || !cajaRes || !cajaPart) return;
@@ -561,11 +542,7 @@
 
 					detalleNivel.textContent = `${limpio} — ${infoNivel.etiqueta}`;
 					imgEl.src = urlCert;
-					imgEl.alt = `Certificado ${infoNivel.nivel} - ${limpio}`;
-					btnDescargar.href = urlCert;
-					btnDescargar.setAttribute("download", nombreArchivo);
-					btnDescargar.dataset.url = urlCert;
-					btnDescargar.dataset.filename = nombreArchivo;
+					imgEl.alt = `Muestra del certificado ${infoNivel.nivel} - ${limpio}`;
 					btnAbrir.href = urlCert;
 					cajaRes.style.display = "block";
 				} catch (err) {
@@ -576,8 +553,6 @@
 
 			const btnBuscar = document.getElementById("btn-buscar-cert");
 			const inputCall = document.getElementById("input-callsign-cert");
-			const btnDesc = document.getElementById("btn-descargar-cert");
-			const estadoDesc = document.getElementById("estado-busqueda-cert");
 
 			if (btnBuscar) {
 				btnBuscar.addEventListener("click", buscarCertificadoColega);
@@ -587,16 +562,6 @@
 					if (e.key === "Enter") {
 						e.preventDefault();
 						buscarCertificadoColega();
-					}
-				});
-			}
-			if (btnDesc) {
-				btnDesc.addEventListener("click", function(e) {
-					const url = btnDesc.dataset.url || btnDesc.href;
-					const filename = btnDesc.dataset.filename || btnDesc.getAttribute("download") || "certificado.jpg";
-					if (url) {
-						e.preventDefault();
-						descargarCertificadoDirecto(url, filename, estadoDesc);
 					}
 				});
 			}
