@@ -56,6 +56,21 @@
 				padding: 0.6rem 0.75rem !important;
 				font-weight: 300;
 			}
+
+			/* --- BOTONES DE BÚSQUEDA Y DESCARGA DE CERTIFICADOS --- */
+			#btn-buscar-cert,
+			#btn-descargar-cert {
+				background-color: #3a3f47 !important;
+				color: #ffffff !important;
+				border: 1px solid #5c6470 !important;
+				box-shadow: none !important;
+			}
+			#btn-buscar-cert:hover,
+			#btn-descargar-cert:hover {
+				background-color: #4b525d !important;
+				color: #ffffff !important;
+				border-color: #768090 !important;
+			}
 		</style>
 	</head>
 	<body class="is-preload">
@@ -447,6 +462,32 @@
 				});
 			}
 
+			async function descargarCertificadoDirecto(url, nombreArchivo, estadoEl) {
+				if (!url) return;
+				const textoPrevio = estadoEl ? estadoEl.textContent : "";
+				try {
+					if (estadoEl) estadoEl.textContent = `Iniciando descarga de ${nombreArchivo}...`;
+					const resp = await fetch(url, { mode: "cors" });
+					if (!resp.ok) throw new Error("Respuesta no OK al descargar");
+					const blob = await resp.blob();
+					const blobUrl = URL.createObjectURL(blob);
+
+					const tempLink = document.createElement("a");
+					tempLink.href = blobUrl;
+					tempLink.download = nombreArchivo || "certificado.jpg";
+					document.body.appendChild(tempLink);
+					tempLink.click();
+					document.body.removeChild(tempLink);
+
+					setTimeout(() => URL.revokeObjectURL(blobUrl), 2000);
+					if (estadoEl) estadoEl.textContent = textoPrevio || `Descarga iniciada para ${nombreArchivo}.`;
+				} catch (err) {
+					console.warn("Descarga directa vía blob no disponible, abriendo enlace:", err);
+					if (estadoEl) estadoEl.textContent = textoPrevio;
+					window.open(url, "_blank", "noopener");
+				}
+			}
+
 			async function buscarCertificadoColega() {
 				const input = document.getElementById("input-callsign-cert");
 				const estado = document.getElementById("estado-busqueda-cert");
@@ -523,6 +564,8 @@
 					imgEl.alt = `Certificado ${infoNivel.nivel} - ${limpio}`;
 					btnDescargar.href = urlCert;
 					btnDescargar.setAttribute("download", nombreArchivo);
+					btnDescargar.dataset.url = urlCert;
+					btnDescargar.dataset.filename = nombreArchivo;
 					btnAbrir.href = urlCert;
 					cajaRes.style.display = "block";
 				} catch (err) {
@@ -533,6 +576,8 @@
 
 			const btnBuscar = document.getElementById("btn-buscar-cert");
 			const inputCall = document.getElementById("input-callsign-cert");
+			const btnDesc = document.getElementById("btn-descargar-cert");
+			const estadoDesc = document.getElementById("estado-busqueda-cert");
 
 			if (btnBuscar) {
 				btnBuscar.addEventListener("click", buscarCertificadoColega);
@@ -542,6 +587,16 @@
 					if (e.key === "Enter") {
 						e.preventDefault();
 						buscarCertificadoColega();
+					}
+				});
+			}
+			if (btnDesc) {
+				btnDesc.addEventListener("click", function(e) {
+					const url = btnDesc.dataset.url || btnDesc.href;
+					const filename = btnDesc.dataset.filename || btnDesc.getAttribute("download") || "certificado.jpg";
+					if (url) {
+						e.preventDefault();
+						descargarCertificadoDirecto(url, filename, estadoDesc);
 					}
 				});
 			}
