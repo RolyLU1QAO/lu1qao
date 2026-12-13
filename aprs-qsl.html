@@ -213,6 +213,47 @@
 				</section>
 				<!-- FIN SECCIÓN -->
 
+				<!-- SECCIÓN: BUSCADOR DE CERTIFICADOS EN R2 -->
+				<section class="post" id="buscador-certificados">
+					<header>
+						<span class="date">Consulta y Descarga</span>
+						<h2>Buscar Certificado por CallSign</h2>
+					</header>
+					<p>Ingresá tu señal distintiva para consultar tu participación en el desafío y, si obtuviste certificado (8 o más eventos), visualizarlo y descargarlo directamente.</p>
+
+					<div class="row gtr-uniform" style="align-items: center;">
+						<div class="col-8 col-12-small">
+							<input
+								type="text"
+								id="input-callsign-cert"
+								placeholder="Ingresá tu CallSign (ej: LU1QAO)"
+								style="text-transform: uppercase;"
+							/>
+						</div>
+						<div class="col-4 col-12-small">
+							<button type="button" id="btn-buscar-cert" class="button primary fit">Buscar Certificado</button>
+						</div>
+					</div>
+
+					<p id="estado-busqueda-cert" style="margin-top: 1rem; margin-bottom: 0.5rem; color: #dcdcdc;"></p>
+
+					<div id="contenedor-participacion-cert" style="display: none; margin-top: 1rem; padding: 1rem; border: 1px solid rgba(255,255,255,0.15); border-radius: 6px; background: rgba(255,255,255,0.03);">
+						<p id="resumen-eventos-cert" style="margin-bottom: 0.5rem; font-weight: bold; color: #f0e68c;"></p>
+						<p id="detalle-eventos-cert" style="margin-bottom: 0; font-size: 0.92rem; color: #dcdcdc;"></p>
+					</div>
+
+					<div id="contenedor-resultado-cert" style="display: none; margin-top: 1.25rem; padding: 1rem; border: 1px solid rgba(255,255,255,0.15); border-radius: 6px; background: rgba(255,255,255,0.03);">
+						<p id="detalle-nivel-cert" style="margin-bottom: 1rem; font-weight: bold; color: #f0e68c;"></p>
+						<span class="image fit" style="max-width: 720px; margin: 0 auto 1rem auto;">
+							<img id="img-certificado-r2" src="" alt="Certificado del colega" />
+						</span>
+						<ul class="actions" style="justify-content: center; flex-wrap: wrap;">
+							<li><a id="btn-descargar-cert" href="" download class="button primary">Descargar Certificado</a></li>
+							<li><a id="btn-abrir-cert" href="" target="_blank" rel="noopener" class="button">Abrir Link Directo</a></li>
+						</ul>
+					</div>
+				</section>
+
 			</div>
 
 			<footer id="footer">
@@ -362,6 +403,149 @@
 				const container = document.getElementById('chart-paises');
 				container.innerHTML = '<div style="text-align: center; color: #888;">El listado de países estará disponible próximamente.</div>';
 			});
+		</script>
+
+		<!-- SCRIPT PARA BUSCAR CERTIFICADO EN R2 USANDO RANKING.JSON -->
+		<script>
+		(function() {
+			const DOMINIO_R2 = "https://qsl.lu1qao.com.ar";
+			let rankingCache = null;
+
+			function obtenerRanking() {
+				if (rankingCache) return Promise.resolve(rankingCache);
+				return fetch("ranking.json")
+					.then(resp => {
+						if (!resp.ok) throw new Error("No se pudo leer ranking.json");
+						return resp.json();
+					})
+					.then(data => {
+						rankingCache = data;
+						return data;
+					});
+			}
+
+			function buscarRegistroCallsign(data, callsign) {
+				if (!data || typeof data !== "object") return null;
+				if (data[callsign]) return data[callsign];
+				const claveCoincidente = Object.keys(data).find(k => k.trim().toUpperCase() === callsign);
+				return claveCoincidente ? data[claveCoincidente] : null;
+			}
+
+			function nivelDesdeTotal(total) {
+				if (total === 10) return { nivel: "ORO", etiqueta: "Certificado de Oro (10/10 eventos)" };
+				if (total === 9) return { nivel: "PLATA", etiqueta: "Certificado de Plata (9/10 eventos)" };
+				if (total === 8) return { nivel: "BRONCE", etiqueta: "Certificado de Bronce (8/10 eventos)" };
+				return null;
+			}
+
+			function verificarImagenExiste(url) {
+				return new Promise(resolve => {
+					const probe = new Image();
+					probe.onload = () => resolve(true);
+					probe.onerror = () => resolve(false);
+					probe.src = url + (url.indexOf("?") === -1 ? "?" : "&") + "v=" + Date.now();
+				});
+			}
+
+			async function buscarCertificadoColega() {
+				const input = document.getElementById("input-callsign-cert");
+				const estado = document.getElementById("estado-busqueda-cert");
+				const cajaPart = document.getElementById("contenedor-participacion-cert");
+				const resumenEv = document.getElementById("resumen-eventos-cert");
+				const detalleEv = document.getElementById("detalle-eventos-cert");
+				const cajaRes = document.getElementById("contenedor-resultado-cert");
+				const detalleNivel = document.getElementById("detalle-nivel-cert");
+				const imgEl = document.getElementById("img-certificado-r2");
+				const btnDescargar = document.getElementById("btn-descargar-cert");
+				const btnAbrir = document.getElementById("btn-abrir-cert");
+
+				if (!input || !estado || !cajaRes || !cajaPart) return;
+
+				const limpio = (input.value || "").trim().toUpperCase().split("-")[0].replace(/[^A-Z0-9]/g, "");
+				cajaRes.style.display = "none";
+				cajaPart.style.display = "none";
+
+				if (!limpio) {
+					estado.textContent = "Por favor, ingresá una señal distintiva válida.";
+					return;
+				}
+
+				estado.textContent = `Consultando registro para ${limpio}...`;
+
+				try {
+					const data = await obtenerRanking();
+					const registro = buscarRegistroCallsign(data, limpio);
+
+					if (!registro) {
+						estado.textContent = `El indicativo ${limpio} no figura en el ranking del desafío.`;
+						return;
+					}
+
+					const eventosLista = Array.isArray(registro.eventos) ? registro.eventos : [];
+					const total = typeof registro.total_eventos === "number" ? registro.total_eventos : eventosLista.length;
+					const infoNivel = nivelDesdeTotal(total);
+
+					if (!infoNivel) {
+						estado.textContent = `El indicativo ${limpio} no alcanzó el mínimo de 8 eventos para obtener certificado.`;
+						resumenEv.textContent = `Participación de ${limpio}: ${total} / 10 eventos completados`;
+						detalleEv.textContent = eventosLista.length > 0
+							? `Eventos en los que obtuvo QSL: ${eventosLista.join(", ")}.`
+							: "No se registraron eventos completados.";
+						cajaPart.style.display = "block";
+						return;
+					}
+
+					const nombreArchivo = `${limpio}_${infoNivel.nivel}.jpg`;
+					const urlCert = `${DOMINIO_R2}/${nombreArchivo}`;
+
+					estado.textContent = `Verificando certificado en R2 para ${limpio}...`;
+					const existe = await verificarImagenExiste(urlCert);
+
+					if (!existe) {
+						estado.textContent = `Te corresponde ${infoNivel.etiqueta}, pero el archivo ${nombreArchivo} aún no figura disponible en R2.`;
+						resumenEv.textContent = `Participación de ${limpio}: ${total} / 10 eventos completados`;
+						detalleEv.textContent = eventosLista.length > 0
+							? `Eventos completados: ${eventosLista.join(", ")}.`
+							: "";
+						cajaPart.style.display = "block";
+						return;
+					}
+
+					estado.textContent = `Certificado disponible para ${limpio}:`;
+					resumenEv.textContent = `Participación de ${limpio}: ${total} / 10 eventos completados`;
+					detalleEv.textContent = eventosLista.length > 0
+						? `Eventos completados: ${eventosLista.join(", ")}.`
+						: "";
+					cajaPart.style.display = "block";
+
+					detalleNivel.textContent = `${limpio} — ${infoNivel.etiqueta}`;
+					imgEl.src = urlCert;
+					imgEl.alt = `Certificado ${infoNivel.nivel} - ${limpio}`;
+					btnDescargar.href = urlCert;
+					btnDescargar.setAttribute("download", nombreArchivo);
+					btnAbrir.href = urlCert;
+					cajaRes.style.display = "block";
+				} catch (err) {
+					console.warn("Error al buscar certificado:", err);
+					estado.textContent = "Ocurrió un problema al consultar los datos. Intentá nuevamente en unos instantes.";
+				}
+			}
+
+			const btnBuscar = document.getElementById("btn-buscar-cert");
+			const inputCall = document.getElementById("input-callsign-cert");
+
+			if (btnBuscar) {
+				btnBuscar.addEventListener("click", buscarCertificadoColega);
+			}
+			if (inputCall) {
+				inputCall.addEventListener("keydown", function(e) {
+					if (e.key === "Enter") {
+						e.preventDefault();
+						buscarCertificadoColega();
+					}
+				});
+			}
+		})();
 		</script>
 	</body>
 </html>
