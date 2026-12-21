@@ -1,0 +1,122 @@
+[
+    {
+        "pais": "Indonesia",
+        "iso": "id",
+        "estaciones": 21
+    },
+    {
+        "pais": "Argentina",
+        "iso": "ar",
+        "estaciones": 19
+    },
+    {
+        "pais": "España",
+        "iso": "es",
+        "estaciones": 14
+    },
+    {
+        "pais": "Chile",
+        "iso": "cl",
+        "estaciones": 6
+    },
+    {
+        "pais": "Ecuador",
+        "iso": "ec",
+        "estaciones": 5
+    },
+    {
+        "pais": "Brasil",
+        "iso": "br",
+        "estaciones": 4
+    },
+    {
+        "pais": "Perú",
+        "iso": "pe",
+        "estaciones": 4
+    },
+    {
+        "pais": "Estados Unidos",
+        "iso": "us",
+        "estaciones": 3
+    },
+    {
+        "pais": "Uruguay",
+        "iso": "uy",
+        "estaciones": 3
+    },
+    {
+        "pais": "Puerto Rico",
+        "iso": "pr",
+        "estaciones": 3
+    },
+    {
+        "pais": "Colombia",
+        "iso": "co",
+        "estaciones": 2
+    },
+    {
+        "pais": "Malasia",
+        "iso": "my",
+        "estaciones": 2
+    },
+    {
+        "pais": "Honduras",
+        "iso": "hn",
+        "estaciones": 2
+    },
+    {
+        "pais": "Canarias",
+        "iso": "es",
+        "estaciones": 2
+    },
+    {
+        "pais": "Alemania",
+        "iso": "de",
+        "estaciones": 2
+    },
+    {
+        "pais": "Turquía",
+        "iso": "tr",
+        "estaciones": 1
+    },
+    {
+        "pais": "Polonia",
+        "iso": "pl",
+        "estaciones": 1
+    },
+    {
+        "pais": "Venezuela",
+        "iso": "ve",
+        "estaciones": 1
+    },
+    {
+        "pais": "Filipinas",
+        "iso": "ph",
+        "estaciones": 1
+    },
+    {
+        "pais": "México",
+        "iso": "mx",
+        "estaciones": 1
+    },
+    {
+        "pais": "Cuba",
+        "iso": "cu",
+        "estaciones": 1
+    },
+    {
+        "pais": "India",
+        "iso": "in",
+        "estaciones": 1
+    },
+    {
+        "pais": "Portugal",
+        "iso": "pt",
+        "estaciones": 1
+    },
+    {
+        "pais": "China",
+        "iso": "cn",
+        "estaciones": 1
+    }
+]
