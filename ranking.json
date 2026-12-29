@@ -1,32 +1,43 @@
 {
-    "CE7SOX": {
+    "CO5WE": {
         "total_eventos": 1,
         "eventos": [
             "01.Hell"
         ]
     },
-    "LU9EFF": {
-        "total_eventos": 1,
+    "YB2VKT": {
+        "total_eventos": 2,
         "eventos": [
-            "01.Hell"
+            "01.Hell",
+            "02.Ruska"
         ]
     },
-    "OA4DOS": {
-        "total_eventos": 1,
+    "LW3DFA": {
+        "total_eventos": 2,
         "eventos": [
-            "01.Hell"
+            "01.Hell",
+            "02.Ruska"
+        ]
+    },
+    "EA7JWA": {
+        "total_eventos": 2,
+        "eventos": [
+            "01.Hell",
+            "02.Ruska"
+        ]
+    },
+    "KG4TRV": {
+        "total_eventos": 2,
+        "eventos": [
+            "01.Hell",
+            "02.Ruska"
         ]
     },
     "HR2LED": {
-        "total_eventos": 1,
+        "total_eventos": 2,
         "eventos": [
-            "01.Hell"
-        ]
-    },
-    "YG3FLB": {
-        "total_eventos": 1,
-        "eventos": [
-            "01.Hell"
+            "01.Hell",
+            "02.Ruska"
         ]
     },
     "HC6AC": {
@@ -35,106 +46,17 @@
             "01.Hell"
         ]
     },
-    "LU7QAY": {
+    "EA2FMO": {
         "total_eventos": 1,
         "eventos": [
             "01.Hell"
         ]
     },
-    "OA4EAG": {
-        "total_eventos": 1,
+    "CX2TG": {
+        "total_eventos": 2,
         "eventos": [
-            "01.Hell"
-        ]
-    },
-    "HK3MAO": {
-        "total_eventos": 1,
-        "eventos": [
-            "01.Hell"
-        ]
-    },
-    "HC1FQ": {
-        "total_eventos": 1,
-        "eventos": [
-            "01.Hell"
-        ]
-    },
-    "PY1RV": {
-        "total_eventos": 1,
-        "eventos": [
-            "01.Hell"
-        ]
-    },
-    "EA5KBS": {
-        "total_eventos": 1,
-        "eventos": [
-            "01.Hell"
-        ]
-    },
-    "LU1XLI": {
-        "total_eventos": 1,
-        "eventos": [
-            "01.Hell"
-        ]
-    },
-    "LU1QEG": {
-        "total_eventos": 1,
-        "eventos": [
-            "01.Hell"
-        ]
-    },
-    "YB2VKT": {
-        "total_eventos": 1,
-        "eventos": [
-            "01.Hell"
-        ]
-    },
-    "9W3FAB": {
-        "total_eventos": 1,
-        "eventos": [
-            "01.Hell"
-        ]
-    },
-    "YD3AFS": {
-        "total_eventos": 1,
-        "eventos": [
-            "01.Hell"
-        ]
-    },
-    "EA1FIR": {
-        "total_eventos": 1,
-        "eventos": [
-            "01.Hell"
-        ]
-    },
-    "YG1CBG": {
-        "total_eventos": 1,
-        "eventos": [
-            "01.Hell"
-        ]
-    },
-    "YC0ASW": {
-        "total_eventos": 1,
-        "eventos": [
-            "01.Hell"
-        ]
-    },
-    "YD4AAE": {
-        "total_eventos": 1,
-        "eventos": [
-            "01.Hell"
-        ]
-    },
-    "CE8TDO": {
-        "total_eventos": 1,
-        "eventos": [
-            "01.Hell"
-        ]
-    },
-    "LU6EGD": {
-        "total_eventos": 1,
-        "eventos": [
-            "01.Hell"
+            "01.Hell",
+            "02.Ruska"
         ]
     },
     "EA2ADP": {
@@ -143,10 +65,173 @@
             "01.Hell"
         ]
     },
-    "CA3EQX": {
+    "EA8CXW": {
+        "total_eventos": 2,
+        "eventos": [
+            "01.Hell",
+            "02.Ruska"
+        ]
+    },
+    "LU9EFF": {
+        "total_eventos": 2,
+        "eventos": [
+            "01.Hell",
+            "02.Ruska"
+        ]
+    },
+    "LU4HEP": {
+        "total_eventos": 2,
+        "eventos": [
+            "01.Hell",
+            "02.Ruska"
+        ]
+    },
+    "EA5KBS": {
+        "total_eventos": 2,
+        "eventos": [
+            "01.Hell",
+            "02.Ruska"
+        ]
+    },
+    "LU1XLI": {
+        "total_eventos": 2,
+        "eventos": [
+            "01.Hell",
+            "02.Ruska"
+        ]
+    },
+    "PY2KMR": {
         "total_eventos": 1,
         "eventos": [
             "01.Hell"
+        ]
+    },
+    "LU9DUV": {
+        "total_eventos": 2,
+        "eventos": [
+            "01.Hell",
+            "02.Ruska"
+        ]
+    },
+    "W4CVT": {
+        "total_eventos": 2,
+        "eventos": [
+            "01.Hell",
+            "02.Ruska"
+        ]
+    },
+    "CE4JWI": {
+        "total_eventos": 2,
+        "eventos": [
+            "01.Hell",
+            "02.Ruska"
+        ]
+    },
+    "DH3AX": {
+        "total_eventos": 2,
+        "eventos": [
+            "01.Hell",
+            "02.Ruska"
+        ]
+    },
+    "PY4EO": {
+        "total_eventos": 2,
+        "eventos": [
+            "01.Hell",
+            "02.Ruska"
+        ]
+    },
+    "DO9CDS": {
+        "total_eventos": 1,
+        "eventos": [
+            "01.Hell"
+        ]
+    },
+    "EA3FJT": {
+        "total_eventos": 1,
+        "eventos": [
+            "01.Hell"
+        ]
+    },
+    "LU2XCV": {
+        "total_eventos": 2,
+        "eventos": [
+            "01.Hell",
+            "02.Ruska"
+        ]
+    },
+    "KE4PIC": {
+        "total_eventos": 1,
+        "eventos": [
+            "01.Hell"
+        ]
+    },
+    "YD6SRR": {
+        "total_eventos": 2,
+        "eventos": [
+            "01.Hell",
+            "02.Ruska"
+        ]
+    },
+    "EA7DNE": {
+        "total_eventos": 2,
+        "eventos": [
+            "01.Hell",
+            "02.Ruska"
+        ]
+    },
+    "CA4FAX": {
+        "total_eventos": 2,
+        "eventos": [
+            "01.Hell",
+            "02.Ruska"
+        ]
+    },
+    "YF1RBS": {
+        "total_eventos": 1,
+        "eventos": [
+            "01.Hell"
+        ]
+    },
+    "SP1RAC": {
+        "total_eventos": 2,
+        "eventos": [
+            "01.Hell",
+            "02.Ruska"
+        ]
+    },
+    "EA1FIR": {
+        "total_eventos": 2,
+        "eventos": [
+            "01.Hell",
+            "02.Ruska"
+        ]
+    },
+    "LW7EDH": {
+        "total_eventos": 2,
+        "eventos": [
+            "01.Hell",
+            "02.Ruska"
+        ]
+    },
+    "YD6HHD": {
+        "total_eventos": 1,
+        "eventos": [
+            "01.Hell"
+        ]
+    },
+    "EA2XG": {
+        "total_eventos": 2,
+        "eventos": [
+            "01.Hell",
+            "02.Ruska"
+        ]
+    },
+    "OA4DKS": {
+        "total_eventos": 2,
+        "eventos": [
+            "01.Hell",
+            "02.Ruska"
         ]
     },
     "LU8EBN": {
@@ -161,22 +246,38 @@
             "01.Hell"
         ]
     },
-    "EA8CXW": {
+    "CX1BJ": {
+        "total_eventos": 2,
+        "eventos": [
+            "01.Hell",
+            "02.Ruska"
+        ]
+    },
+    "YV5GHW": {
         "total_eventos": 1,
         "eventos": [
             "01.Hell"
         ]
     },
-    "LU9DUV": {
-        "total_eventos": 1,
+    "LU4EOU": {
+        "total_eventos": 2,
         "eventos": [
-            "01.Hell"
+            "01.Hell",
+            "02.Ruska"
         ]
     },
-    "CX3JG": {
-        "total_eventos": 1,
+    "CE7SOX": {
+        "total_eventos": 2,
         "eventos": [
-            "01.Hell"
+            "01.Hell",
+            "02.Ruska"
+        ]
+    },
+    "LW9EBQ": {
+        "total_eventos": 2,
+        "eventos": [
+            "01.Hell",
+            "02.Ruska"
         ]
     },
     "YC1IVW": {
@@ -185,103 +286,104 @@
             "01.Hell"
         ]
     },
-    "LU9TRL": {
-        "total_eventos": 1,
-        "eventos": [
-            "01.Hell"
-        ]
-    },
-    "SP1RAC": {
-        "total_eventos": 1,
-        "eventos": [
-            "01.Hell"
-        ]
-    },
-    "EA1AUM": {
-        "total_eventos": 1,
-        "eventos": [
-            "01.Hell"
-        ]
-    },
     "WP4TUN": {
-        "total_eventos": 1,
+        "total_eventos": 2,
         "eventos": [
-            "01.Hell"
+            "01.Hell",
+            "02.Ruska"
         ]
     },
-    "CA4FAX": {
-        "total_eventos": 1,
+    "BI2QHS": {
+        "total_eventos": 2,
         "eventos": [
-            "01.Hell"
+            "01.Hell",
+            "02.Ruska"
+        ]
+    },
+    "DW3MWA": {
+        "total_eventos": 2,
+        "eventos": [
+            "01.Hell",
+            "02.Ruska"
         ]
     },
     "LU1QCR": {
-        "total_eventos": 1,
+        "total_eventos": 2,
         "eventos": [
-            "01.Hell"
+            "01.Hell",
+            "02.Ruska"
         ]
     },
-    "YD2VLD": {
-        "total_eventos": 1,
+    "EA1IOT": {
+        "total_eventos": 2,
         "eventos": [
-            "01.Hell"
+            "01.Hell",
+            "02.Ruska"
         ]
     },
-    "HC3RJ": {
-        "total_eventos": 1,
+    "EA4DAC": {
+        "total_eventos": 2,
         "eventos": [
-            "01.Hell"
+            "01.Hell",
+            "02.Ruska"
         ]
     },
-    "HQ2CAG": {
+    "KP4LCA": {
+        "total_eventos": 2,
+        "eventos": [
+            "01.Hell",
+            "02.Ruska"
+        ]
+    },
+    "LU1QEG": {
+        "total_eventos": 2,
+        "eventos": [
+            "01.Hell",
+            "02.Ruska"
+        ]
+    },
+    "CA3PVF": {
+        "total_eventos": 2,
+        "eventos": [
+            "01.Hell",
+            "02.Ruska"
+        ]
+    },
+    "LU9TRL": {
+        "total_eventos": 2,
+        "eventos": [
+            "01.Hell",
+            "02.Ruska"
+        ]
+    },
+    "LU1HFE": {
         "total_eventos": 1,
         "eventos": [
             "01.Hell"
         ]
     },
     "CT1FOQ": {
-        "total_eventos": 1,
+        "total_eventos": 2,
         "eventos": [
-            "01.Hell"
+            "01.Hell",
+            "02.Ruska"
         ]
     },
-    "EA2XG": {
-        "total_eventos": 1,
+    "WP4TZM": {
+        "total_eventos": 2,
         "eventos": [
-            "01.Hell"
+            "01.Hell",
+            "02.Ruska"
         ]
     },
-    "YC2UAI": {
-        "total_eventos": 1,
+    "EA7LKN": {
+        "total_eventos": 2,
         "eventos": [
-            "01.Hell"
+            "01.Hell",
+            "02.Ruska"
         ]
     },
-    "LW7EDH": {
-        "total_eventos": 1,
-        "eventos": [
-            "01.Hell"
-        ]
-    },
-    "CE4JWI": {
-        "total_eventos": 1,
-        "eventos": [
-            "01.Hell"
-        ]
-    },
-    "KE4PIC": {
-        "total_eventos": 1,
-        "eventos": [
-            "01.Hell"
-        ]
-    },
-    "YD3ATQ": {
-        "total_eventos": 1,
-        "eventos": [
-            "01.Hell"
-        ]
-    },
-    "LU4HEP": {
+    "9W3FAB": {
         "total_eventos": 1,
         "eventos": [
             "01.Hell"
@@ -293,124 +395,18 @@
             "01.Hell"
         ]
     },
-    "OA4DKS": {
-        "total_eventos": 1,
-        "eventos": [
-            "01.Hell"
-        ]
-    },
-    "LU6MDG": {
-        "total_eventos": 1,
-        "eventos": [
-            "01.Hell"
-        ]
-    },
-    "PY4EO": {
-        "total_eventos": 1,
-        "eventos": [
-            "01.Hell"
-        ]
-    },
-    "YD7JWX": {
-        "total_eventos": 1,
-        "eventos": [
-            "01.Hell"
-        ]
-    },
-    "HJ7OZ": {
-        "total_eventos": 1,
-        "eventos": [
-            "01.Hell"
-        ]
-    },
-    "KG4TRV": {
-        "total_eventos": 1,
-        "eventos": [
-            "01.Hell"
-        ]
-    },
-    "PY2KMR": {
-        "total_eventos": 1,
-        "eventos": [
-            "01.Hell"
-        ]
-    },
-    "EC1ABW": {
-        "total_eventos": 1,
-        "eventos": [
-            "01.Hell"
-        ]
-    },
     "XE1JMB": {
-        "total_eventos": 1,
+        "total_eventos": 2,
         "eventos": [
-            "01.Hell"
+            "01.Hell",
+            "02.Ruska"
         ]
     },
-    "LU4EOU": {
-        "total_eventos": 1,
+    "YC0ASW": {
+        "total_eventos": 2,
         "eventos": [
-            "01.Hell"
-        ]
-    },
-    "CA3PVF": {
-        "total_eventos": 1,
-        "eventos": [
-            "01.Hell"
-        ]
-    },
-    "YD6AWR": {
-        "total_eventos": 1,
-        "eventos": [
-            "01.Hell"
-        ]
-    },
-    "VU25RK": {
-        "total_eventos": 1,
-        "eventos": [
-            "01.Hell"
-        ]
-    },
-    "YV5GHW": {
-        "total_eventos": 1,
-        "eventos": [
-            "01.Hell"
-        ]
-    },
-    "CX1BJ": {
-        "total_eventos": 1,
-        "eventos": [
-            "01.Hell"
-        ]
-    },
-    "LU2XCV": {
-        "total_eventos": 1,
-        "eventos": [
-            "01.Hell"
-        ]
-    },
-    "HC3RB": {
-        "total_eventos": 1,
-        "eventos": [
-            "01.Hell"
-        ]
-    },
-    "BI2QHS": {
-        "total_eventos": 1,
-        "eventos": [
-            "01.Hell"
-        ]
-    },
-    "PP5PK": {
-        "total_eventos": 1,
-        "eventos": [
-            "01.Hell"
-        ]
-    },
-    "EA4DAC": {
-        "total_eventos": 1,
-        "eventos": [
-            "01.Hell"
+            "01.Hell",
+            "02.Ruska"
         ]
     },
     "LU2EKN": {
@@ -419,46 +415,11 @@
             "01.Hell"
         ]
     },
-    "LU1QCH": {
-        "total_eventos": 1,
+    "HC3RJ": {
+        "total_eventos": 2,
         "eventos": [
-            "01.Hell"
-        ]
-    },
-    "EA7LKN": {
-        "total_eventos": 1,
-        "eventos": [
-            "01.Hell"
-        ]
-    },
-    "EA7DNE": {
-        "total_eventos": 1,
-        "eventos": [
-            "01.Hell"
-        ]
-    },
-    "LW9EBQ": {
-        "total_eventos": 1,
-        "eventos": [
-            "01.Hell"
-        ]
-    },
-    "YD2UNL": {
-        "total_eventos": 1,
-        "eventos": [
-            "01.Hell"
-        ]
-    },
-    "YD6HHD": {
-        "total_eventos": 1,
-        "eventos": [
-            "01.Hell"
-        ]
-    },
-    "YD6SRR": {
-        "total_eventos": 1,
-        "eventos": [
-            "01.Hell"
+            "01.Hell",
+            "02.Ruska"
         ]
     },
     "EA8DPO": {
@@ -467,28 +428,18 @@
             "01.Hell"
         ]
     },
+    "PP5PK": {
+        "total_eventos": 2,
+        "eventos": [
+            "01.Hell",
+            "02.Ruska"
+        ]
+    },
     "EA7FP": {
-        "total_eventos": 1,
+        "total_eventos": 2,
         "eventos": [
-            "01.Hell"
-        ]
-    },
-    "LU1HFE": {
-        "total_eventos": 1,
-        "eventos": [
-            "01.Hell"
-        ]
-    },
-    "EA2FMO": {
-        "total_eventos": 1,
-        "eventos": [
-            "01.Hell"
-        ]
-    },
-    "CX2TG": {
-        "total_eventos": 1,
-        "eventos": [
-            "01.Hell"
+            "01.Hell",
+            "02.Ruska"
         ]
     },
     "9W8RBR": {
@@ -497,22 +448,77 @@
             "01.Hell"
         ]
     },
-    "YG3EKK": {
+    "HJ7OZ": {
+        "total_eventos": 2,
+        "eventos": [
+            "01.Hell",
+            "02.Ruska"
+        ]
+    },
+    "YD2VLD": {
         "total_eventos": 1,
         "eventos": [
             "01.Hell"
         ]
     },
-    "EA3FJT": {
+    "PY1RV": {
+        "total_eventos": 2,
+        "eventos": [
+            "01.Hell",
+            "02.Ruska"
+        ]
+    },
+    "EC1ABW": {
         "total_eventos": 1,
         "eventos": [
             "01.Hell"
         ]
     },
-    "W4CVT": {
+    "LU7QAY": {
         "total_eventos": 1,
         "eventos": [
             "01.Hell"
+        ]
+    },
+    "YD6AWR": {
+        "total_eventos": 2,
+        "eventos": [
+            "01.Hell",
+            "02.Ruska"
+        ]
+    },
+    "LU1QCH": {
+        "total_eventos": 1,
+        "eventos": [
+            "01.Hell"
+        ]
+    },
+    "YG3COM": {
+        "total_eventos": 2,
+        "eventos": [
+            "01.Hell",
+            "02.Ruska"
+        ]
+    },
+    "VU25RK": {
+        "total_eventos": 2,
+        "eventos": [
+            "01.Hell",
+            "02.Ruska"
+        ]
+    },
+    "YG3FLB": {
+        "total_eventos": 2,
+        "eventos": [
+            "01.Hell",
+            "02.Ruska"
+        ]
+    },
+    "YD3ATQ": {
+        "total_eventos": 2,
+        "eventos": [
+            "01.Hell",
+            "02.Ruska"
         ]
     },
     "YF3CJU": {
@@ -521,88 +527,262 @@
             "01.Hell"
         ]
     },
-    "EA7JWA": {
+    "YD3AFS": {
+        "total_eventos": 2,
+        "eventos": [
+            "01.Hell",
+            "02.Ruska"
+        ]
+    },
+    "OA4EAG": {
+        "total_eventos": 2,
+        "eventos": [
+            "01.Hell",
+            "02.Ruska"
+        ]
+    },
+    "YD2UNL": {
+        "total_eventos": 1,
+        "eventos": [
+            "01.Hell"
+        ]
+    },
+    "YC2UAI": {
+        "total_eventos": 2,
+        "eventos": [
+            "01.Hell",
+            "02.Ruska"
+        ]
+    },
+    "EA1AUM": {
+        "total_eventos": 2,
+        "eventos": [
+            "01.Hell",
+            "02.Ruska"
+        ]
+    },
+    "YG1CBG": {
+        "total_eventos": 1,
+        "eventos": [
+            "01.Hell"
+        ]
+    },
+    "LU6MDG": {
+        "total_eventos": 2,
+        "eventos": [
+            "01.Hell",
+            "02.Ruska"
+        ]
+    },
+    "TA3CKY": {
+        "total_eventos": 2,
+        "eventos": [
+            "01.Hell",
+            "02.Ruska"
+        ]
+    },
+    "CX3JG": {
+        "total_eventos": 2,
+        "eventos": [
+            "01.Hell",
+            "02.Ruska"
+        ]
+    },
+    "YD4AAE": {
+        "total_eventos": 2,
+        "eventos": [
+            "01.Hell",
+            "02.Ruska"
+        ]
+    },
+    "HQ2CAG": {
+        "total_eventos": 1,
+        "eventos": [
+            "01.Hell"
+        ]
+    },
+    "LU6EGD": {
+        "total_eventos": 2,
+        "eventos": [
+            "01.Hell",
+            "02.Ruska"
+        ]
+    },
+    "HC3RB": {
         "total_eventos": 1,
         "eventos": [
             "01.Hell"
         ]
     },
     "YD3HNL": {
-        "total_eventos": 1,
+        "total_eventos": 2,
         "eventos": [
-            "01.Hell"
+            "01.Hell",
+            "02.Ruska"
         ]
     },
-    "DO9CDS": {
-        "total_eventos": 1,
+    "HK3MAO": {
+        "total_eventos": 2,
         "eventos": [
-            "01.Hell"
+            "01.Hell",
+            "02.Ruska"
         ]
     },
-    "DH3AX": {
-        "total_eventos": 1,
+    "CA3EQX": {
+        "total_eventos": 2,
         "eventos": [
-            "01.Hell"
+            "01.Hell",
+            "02.Ruska"
         ]
     },
-    "KP4LCA": {
-        "total_eventos": 1,
+    "HC1FQ": {
+        "total_eventos": 2,
         "eventos": [
-            "01.Hell"
+            "01.Hell",
+            "02.Ruska"
         ]
     },
-    "YF1RBS": {
-        "total_eventos": 1,
+    "YD7JWX": {
+        "total_eventos": 2,
         "eventos": [
-            "01.Hell"
+            "01.Hell",
+            "02.Ruska"
         ]
     },
-    "TA3CKY": {
-        "total_eventos": 1,
+    "YG3EKK": {
+        "total_eventos": 2,
         "eventos": [
-            "01.Hell"
+            "01.Hell",
+            "02.Ruska"
         ]
     },
     "YD6ASL": {
-        "total_eventos": 1,
+        "total_eventos": 2,
         "eventos": [
-            "01.Hell"
+            "01.Hell",
+            "02.Ruska"
         ]
     },
-    "DW3MWA": {
-        "total_eventos": 1,
+    "CE8TDO": {
+        "total_eventos": 2,
         "eventos": [
-            "01.Hell"
+            "01.Hell",
+            "02.Ruska"
         ]
     },
-    "EA1IOT": {
-        "total_eventos": 1,
+    "OA4DOS": {
+        "total_eventos": 2,
         "eventos": [
-            "01.Hell"
+            "01.Hell",
+            "02.Ruska"
         ]
     },
-    "CO5WE": {
+    "LW1DOW": {
         "total_eventos": 1,
         "eventos": [
-            "01.Hell"
+            "02.Ruska"
         ]
     },
-    "WP4TZM": {
+    "YC1SNI": {
         "total_eventos": 1,
         "eventos": [
-            "01.Hell"
+            "02.Ruska"
         ]
     },
-    "YG3COM": {
+    "LU3QJL": {
         "total_eventos": 1,
         "eventos": [
-            "01.Hell"
+            "02.Ruska"
         ]
     },
-    "LW3DFA": {
+    "YF4FUV": {
         "total_eventos": 1,
         "eventos": [
-            "01.Hell"
+            "02.Ruska"
+        ]
+    },
+    "EA5JLJ": {
+        "total_eventos": 1,
+        "eventos": [
+            "02.Ruska"
+        ]
+    },
+    "LU2EQI": {
+        "total_eventos": 1,
+        "eventos": [
+            "02.Ruska"
+        ]
+    },
+    "EB1CU": {
+        "total_eventos": 1,
+        "eventos": [
+            "02.Ruska"
+        ]
+    },
+    "CO5ABC": {
+        "total_eventos": 1,
+        "eventos": [
+            "02.Ruska"
+        ]
+    },
+    "EA3JBB": {
+        "total_eventos": 1,
+        "eventos": [
+            "02.Ruska"
+        ]
+    },
+    "YD2ATZ": {
+        "total_eventos": 1,
+        "eventos": [
+            "02.Ruska"
+        ]
+    },
+    "YD7KVL": {
+        "total_eventos": 1,
+        "eventos": [
+            "02.Ruska"
+        ]
+    },
+    "LU1QAO": {
+        "total_eventos": 1,
+        "eventos": [
+            "02.Ruska"
+        ]
+    },
+    "EA8CPU": {
+        "total_eventos": 1,
+        "eventos": [
+            "02.Ruska"
+        ]
+    },
+    "LU4ELA": {
+        "total_eventos": 1,
+        "eventos": [
+            "02.Ruska"
+        ]
+    },
+    "HJ4WT": {
+        "total_eventos": 1,
+        "eventos": [
+            "02.Ruska"
+        ]
+    },
+    "EA4DSU": {
+        "total_eventos": 1,
+        "eventos": [
+            "02.Ruska"
+        ]
+    },
+    "EA5FM": {
+        "total_eventos": 1,
+        "eventos": [
+            "02.Ruska"
+        ]
+    },
+    "XE2JJC": {
+        "total_eventos": 1,
+        "eventos": [
+            "02.Ruska"
         ]
     }
 }

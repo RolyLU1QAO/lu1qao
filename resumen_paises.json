@@ -2,17 +2,17 @@
     {
         "pais": "Indonesia",
         "iso": "id",
-        "estaciones": 21
+        "estaciones": 25
     },
     {
         "pais": "Argentina",
         "iso": "ar",
-        "estaciones": 19
+        "estaciones": 24
     },
     {
         "pais": "España",
         "iso": "es",
-        "estaciones": 14
+        "estaciones": 19
     },
     {
         "pais": "Chile",
@@ -25,23 +25,18 @@
         "estaciones": 5
     },
     {
-        "pais": "Brasil",
-        "iso": "br",
-        "estaciones": 4
-    },
-    {
         "pais": "Perú",
         "iso": "pe",
         "estaciones": 4
     },
     {
-        "pais": "Estados Unidos",
-        "iso": "us",
-        "estaciones": 3
+        "pais": "Brasil",
+        "iso": "br",
+        "estaciones": 4
     },
     {
-        "pais": "Uruguay",
-        "iso": "uy",
+        "pais": "Estados Unidos",
+        "iso": "us",
         "estaciones": 3
     },
     {
@@ -52,11 +47,21 @@
     {
         "pais": "Colombia",
         "iso": "co",
-        "estaciones": 2
+        "estaciones": 3
     },
     {
-        "pais": "Malasia",
-        "iso": "my",
+        "pais": "Canarias",
+        "iso": "es",
+        "estaciones": 3
+    },
+    {
+        "pais": "Uruguay",
+        "iso": "uy",
+        "estaciones": 3
+    },
+    {
+        "pais": "Alemania",
+        "iso": "de",
         "estaciones": 2
     },
     {
@@ -65,28 +70,28 @@
         "estaciones": 2
     },
     {
-        "pais": "Canarias",
-        "iso": "es",
+        "pais": "Cuba",
+        "iso": "cu",
         "estaciones": 2
     },
     {
-        "pais": "Alemania",
-        "iso": "de",
+        "pais": "México",
+        "iso": "mx",
         "estaciones": 2
+    },
+    {
+        "pais": "Malasia",
+        "iso": "my",
+        "estaciones": 2
+    },
+    {
+        "pais": "India",
+        "iso": "in",
+        "estaciones": 1
     },
     {
         "pais": "Turquía",
         "iso": "tr",
-        "estaciones": 1
-    },
-    {
-        "pais": "Polonia",
-        "iso": "pl",
-        "estaciones": 1
-    },
-    {
-        "pais": "Venezuela",
-        "iso": "ve",
         "estaciones": 1
     },
     {
@@ -95,28 +100,23 @@
         "estaciones": 1
     },
     {
-        "pais": "México",
-        "iso": "mx",
+        "pais": "Venezuela",
+        "iso": "ve",
         "estaciones": 1
     },
     {
-        "pais": "Cuba",
-        "iso": "cu",
-        "estaciones": 1
-    },
-    {
-        "pais": "India",
-        "iso": "in",
-        "estaciones": 1
-    },
-    {
-        "pais": "Portugal",
-        "iso": "pt",
+        "pais": "Polonia",
+        "iso": "pl",
         "estaciones": 1
     },
     {
         "pais": "China",
         "iso": "cn",
+        "estaciones": 1
+    },
+    {
+        "pais": "Portugal",
+        "iso": "pt",
         "estaciones": 1
     }
 ]
